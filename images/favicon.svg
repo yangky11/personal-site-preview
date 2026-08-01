@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KY monogram">
+  <rect width="64" height="64" fill="#315774"/>
+  <path d="M14 13v38h7V35l13 16h9L27 31l15-18h-9L21 28V13h-7Z" fill="#fff"/>
+  <path d="m38 13 7 13 7-13h8L49 33v18h-7V33L30 13h8Z" fill="#b8c8c2" opacity=".9"/>
+</svg>

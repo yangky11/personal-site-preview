@@ -1,0 +1,12 @@
+cv/*.aux
+cv/*.fdb_latexmk
+cv/*.fls
+cv/*.log
+cv/*.out
+cv/*.pdf
+images/*.jpg
+images/goedel-prover-v2.png
+images/verina.png
+images/leandojo.jpg
+tmp/
+.DS_Store

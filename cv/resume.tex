@@ -1,0 +1,149 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.62in,top=0.54in,bottom=0.52in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{parskip}
+\pagestyle{empty}
+
+\definecolor{ink}{HTML}{20262E}
+\definecolor{blue}{HTML}{315774}
+\definecolor{sage}{HTML}{6A8078}
+\definecolor{rule}{HTML}{D7DDDF}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=blue,
+  linkcolor=blue,
+  pdfauthor={Kaiyu Yang},
+  pdftitle={Kaiyu Yang - Professional Research Resume},
+  pdfsubject={Artificial intelligence, mathematical reasoning, and verification}
+}
+
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0pt}{}[\vspace{-4pt}\color{rule}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+
+\newcommand{\role}[4]{%
+  \textbf{#1}\hfill {\color{sage}\small #2}\\[-1pt]
+  \textit{#3}\hfill {\small #4}\par
+}
+
+\newcommand{\systementry}[3]{%
+  \textbf{\href{#2}{#1}}\hfill {\color{sage}\small #3}\par
+}
+
+\newcommand{\pubentry}[3]{%
+  \textbf{\href{#2}{#1}}\hfill {\color{sage}\small #3}\par
+}
+
+\begin{document}
+
+{\fontsize{27}{30}\selectfont\bfseries Kaiyu Yang}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\raggedleft
+\textbf{Lead Scientist, Verifiable AI Lab}\par
+\href{https://www.apodex.ai/}{Apodex} $\cdot$ Redwood City, CA\par
+\href{mailto:kaiyuy@alumni.princeton.edu}{kaiyuy@alumni.princeton.edu}
+\end{minipage}
+
+\vspace{3pt}
+\href{https://yangky11.github.io}{yangky11.github.io}
+$\cdot$ \href{https://scholar.google.com/citations?user=FciCu4EAAAAJ}{Google Scholar}
+$\cdot$ \href{https://github.com/yangky11}{GitHub}
+
+\section*{Profile}
+Research leader building more capable and verifiable AI systems. I lead a small team working across the full stack of mathematical reasoning for large language models, from pre-training and mid-training through post-training and agents. I also develop formal verification for training infrastructure and verifiers for efficient, reliable long-horizon agents.
+
+\section*{Experience}
+\role{Apodex}{03/2026 - Present}{Lead Scientist, Verifiable AI Lab}{Redwood City, CA}
+\begin{itemize}
+  \item Lead a small research team developing mathematical capabilities across pre-training, mid-training, post-training, and agent systems.
+  \item Develop formal methods for verifying LLM training infrastructure and reducing silent correctness failures.
+  \item Build verifier-driven methods that make long-horizon agents more efficient, reliable, and auditable.
+  \item Contributed to Apodex 1.0, a verification-centric system for deep research.
+\end{itemize}
+
+\role{Meta Fundamental AI Research (FAIR)}{06/2024 - 12/2025}{Research Scientist}{New York, NY}
+\begin{itemize}
+  \item Researched formal mathematical reasoning and verifiable generation, contributing to Goedel-Prover-V2, Verina, and related systems.
+\end{itemize}
+
+\role{California Institute of Technology}{09/2022 - 05/2024}{Computing, Data, and Society Postdoctoral Fellow}{Pasadena, CA}
+\begin{itemize}
+  \item Developed learning-based systems for theorem proving and formal reasoning, including LeanDojo and Lean Copilot.
+\end{itemize}
+
+\section*{Selected Systems and Research}
+\systementry{Goedel-Code-Prover}{https://arxiv.org/abs/2603.19329}{COLM 2026}
+An 8B model for verified code generation in Lean that plans proof structure before tactic-level search; achieved a 62.0\% prove success rate across three benchmarks.
+
+\systementry{Goedel-Prover-V2}{https://blog.goedel-prover.com/}{ICLR 2026}
+An open theorem prover built through scaffolded data synthesis and self-correction; doubled prior Pass@32 performance on PutnamBench with a substantially smaller model.
+
+\systementry{Verina}{https://verina.io/}{ICLR 2026}
+A benchmark and evaluation framework for jointly generating code, formal specifications, and machine-checkable proofs in Lean.
+
+\systementry{LeanDojo}{https://www.leandojo.org/}{NeurIPS 2023 Oral}
+An open-source platform for training, evaluating, and deploying learning-based theorem provers with retrieval from Lean repositories.
+
+\newpage
+
+{\fontsize{18}{21}\selectfont\bfseries Kaiyu Yang}\hfill
+{\small Professional Research Resume $\cdot$ Page 2}
+
+\section*{Selected Publications}
+\pubentry{Formal Mathematical Reasoning: A New Frontier in AI}{https://arxiv.org/abs/2412.16075}{ICML 2025 Spotlight / CACM}
+Position paper arguing that formal systems are a necessary complement to informal mathematical reasoning in AI.
+
+\pubentry{ProofOptimizer}{https://proof-optimizer.github.io/}{ICLR 2026}
+Training language models to simplify machine-checkable proofs without human demonstrations.
+
+\pubentry{Lean Finder}{https://arxiv.org/abs/2510.15940}{ICLR 2026}
+Semantic search for Lean and mathlib aligned with the intents of mathematicians and theorem-proving users.
+
+\pubentry{Goedel-Prover}{https://blog.goedel-prover.com/}{COLM 2025}
+An open-source theorem prover trained with 1.64 million synthesized formal statements.
+
+\pubentry{Lean Copilot}{https://arxiv.org/abs/2404.12534}{NeuS 2025}
+A framework for running neural inference inside Lean and building interactive proof automation.
+
+\pubentry{Autoformalizing Euclidean Geometry}{https://arxiv.org/abs/2405.17216}{ICML 2024}
+LeanEuclid, a benchmark and formal system for translating informal geometry into machine-checkable form.
+
+\pubentry{Learning to Prove Theorems via Interacting with Proof Assistants}{https://arxiv.org/abs/1905.09381}{ICML 2019}
+CoqGym and ASTactic, early infrastructure and learning systems for theorem proving in proof assistants.
+
+\vspace{2pt}
+Complete publication record: \href{https://scholar.google.com/citations?user=FciCu4EAAAAJ}{Google Scholar} and \href{https://yangky11.github.io/archive.html}{website archive}.
+
+\section*{Open Source and Research Leadership}
+\begin{itemize}
+  \item Core developer of \href{https://github.com/lean-dojo/LeanDojo}{LeanDojo}, \href{https://github.com/lean-dojo/ReProver}{ReProver}, \href{https://github.com/lean-dojo/LeanCopilot}{LeanCopilot}, and \href{https://github.com/princeton-vl/CoqGym}{CoqGym}.
+  \item Organizer, 6th Workshop on Mathematical Reasoning and AI at NeurIPS 2026; co-organizer of the 2025 and 2023 editions and the NeurIPS 2023 theorem-proving tutorial.
+  \item Area Chair: ICML 2025-2026, NeurIPS 2026, and ECCV 2024.
+  \item Mentored researchers who continued to doctoral programs and research roles at Caltech, Cornell, CUHK, Toronto, and Together AI.
+\end{itemize}
+
+\section*{Selected Recognition}
+\begin{tabularx}{\textwidth}{@{}Xr@{}}
+Siebel Scholar & 2022\\
+Outstanding Reviewer, CVPR & 2020, 2021\\
+NeurIPS Oral Presentation, LeanDojo & 2023\\
+ICML Spotlight, Formal Mathematical Reasoning & 2025\\
+\end{tabularx}
+
+\section*{Education}
+\textbf{Princeton University}, Ph.D. in Computer Science \hfill 2022\\
+\textbf{University of Michigan}, M.S. in Computer Science and Engineering \hfill 2018\\
+\textbf{Tsinghua University}, B.Eng. in Computer Science; B.S. in Mathematics \hfill 2016
+
+\end{document}

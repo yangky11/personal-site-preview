@@ -1,0 +1,608 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% LaTeX Template: Curriculum Vitae
+%
+% Source: http://www.howtotex.com/
+% Feel free to distribute this template, but please keep the
+% referal to HowToTeX.com.
+% Date: July 2011
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% How to use writeLaTeX: 
+%
+% You edit the source code here on the left, and the preview on the
+% right shows you the result within a few seconds.
+%
+% Bookmark this page and share the URL with your co-authors. They can
+% edit at the same time!
+%
+% You can upload figures, bibliographies, custom classes and
+% styles using the files menu.
+%
+% If you're new to LaTeX, the wikibook is a great place to start:
+% http://en.wikibooks.org/wiki/LaTeX
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[paper=a4,fontsize=11pt]{scrartcl} % KOMA-article class
+							
+\usepackage{hyperref}
+\usepackage{enumitem}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=MidnightBlue,
+  pdfauthor={Kaiyu Yang},
+  pdftitle={Kaiyu Yang - Academic CV},
+  pdfsubject={Artificial intelligence, mathematical reasoning, and verification}
+}
+\usepackage[english]{babel}
+\usepackage[utf8x]{inputenc}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage{amsmath,amsfonts,amsthm}     % Math packages
+\usepackage{graphicx}                    % Enable pdflatex
+\usepackage[svgnames]{xcolor}            % Colors by their 'svgnames'
+\usepackage{geometry}
+\geometry{margin=0.88in}
+	\textheight=700px                    % Saving trees ;-)
+\usepackage{url}
+\usepackage{marvosym}
+
+\frenchspacing              % Better looking spacings after periods
+% \pagestyle{empty}           % No pagenumbers/headers/footers
+
+%%% Custom sectioning (sectsty package)
+%%% ------------------------------------------------------------
+\usepackage{sectsty}
+
+\sectionfont{%			            % Change font of \section command
+	% \usefont{OT1}{phv}{b}{n}%		% bch-b-n: CharterBT-Bold font
+	\sectionrule{0pt}{0pt}{-5pt}{3pt}}
+
+%%% Macros
+%%% ------------------------------------------------------------
+\newcommand{\cutspace}{\vspace{0mm}}
+
+\newlength{\spacebox}
+\settowidth{\spacebox}{8888888888}			% Box to align text
+\newcommand{\sepspace}{\vspace*{1em}}		% Vertical space macro
+
+\newcommand{\MyName}[1]{ % Name
+		\Huge \usefont{OT1}{phv}{b}{n} \hfill #1
+		\par \normalsize \normalfont}
+		
+\newcommand{\MySlogan}[3]{ % Slogan (optional)
+		\large \usefont{OT1}{phv}{m}{n}
+		\hfill \textit{#1} \par
+		\hfill #2 \par
+		\hfill #3 \par 
+		\normalsize \normalfont}
+
+\newcommand{\NewPart}[1]{\cutspace\section*{\uppercase{#1}}}
+
+\newcommand{\PersonalEntry}[2]{
+		\noindent\hangindent=2em\hangafter=0 % Indentation
+		\parbox{\spacebox}{        % Box to align text
+		\textit{#1}}		       % Entry name (birth, address, etc.)
+		\hspace{1.5em} #2 \par}    % Entry value
+
+\newcommand{\SkillsEntry}[2]{      % Same as \PersonalEntry
+		\noindent\hangindent=2em\hangafter=0 % Indentation
+		\parbox{2.2\spacebox}{        % Box to align text
+		\textit{#1}}			   % Entry name (birth, address, etc.)
+		\hspace{1.5em} #2 \par}    % Entry value	
+		
+\newcommand{\EducationEntry}[4]{
+		\noindent \textbf{#1} \hfill      % Study
+		#2 \par  % Duration
+		\noindent #3 \par        % School
+		\noindent\hangindent=2em\hangafter=0 \small #4 % Description
+		\normalsize \par}
+
+\newcommand{\WorkEntry}[4]{				  % Same as \EducationEntry
+		\noindent \small \textbf{#1} \hfill      % Jobname
+		#2 \par  % Duration
+		\noindent #3 \par              % Company
+		\noindent\hangindent=2em\hangafter=0 \small #4 % Description
+		\normalsize \par}
+		
+\newcommand{\Project}[3]{				  % Same as \EducationEntry
+		\noindent \textbf{#1} \hfill      % Jobname
+		#2 \par  % Duration
+		\noindent\hangindent=2em\hangafter=0 \small #3 % Description
+		\normalsize \par}
+		
+\newcommand{\AwardEntry}[3]{				  % Same as \EducationEntry
+		\noindent \small \textbf{#1} \hfill      % Jobname
+		#2 \par  % Duration
+		\noindent \hangindent=2em\hangafter=0 \textit{#3} \par              % Company
+		\normalsize \par}
+	
+\newcommand{\MediaEntry}[3]{				  % Same as \EducationEntry
+		\noindent \small \textbf{#1} \hfill 
+		#2 \par
+		\noindent \hangindent=2em\hangafter=0 \textit{#3} \par
+		\normalsize \par}
+		
+\newcommand{\GrantEntry}[3]{				  % Same as \EducationEntry
+		\noindent \textbf{#1} \hfill      % Jobname
+		#2 \par  % Duration
+		\noindent \hangindent=2em\hangafter=0 \textit{#3} \par              % Company
+		\normalsize \par}
+		
+		
+\newcommand{\TalkEntry}[2]{
+		\noindent \small \textbf{#1} \par
+		\noindent \hangindent=2em\hangafter=0 \small #2 \par
+		\normalsize \par}
+		
+\newcommand{\Publication}[3]{
+        \noindent \small \href{#3}{\color{black}{#1}} \hfill \par
+        #2
+	    \normalsize \par}
+	  
+\newcommand{\kaiyu}[1]{\textcolor{red}{#1}}
+
+
+
+%%%% TODOs
+% 2. Dissertation title/topic before advisor or committee
+
+
+
+%%% Begin Document
+%%% ------------------------------------------------------------
+\begin{document}
+% you can upload a photo and include it here...
+%\begin{wrapfigure}{l}{0.5\textwidth}
+%	\vspace*{-2em}
+%		\includegraphics[width=0.15\textwidth]{photo}
+%\end{wrapfigure}
+
+\MyName{Kaiyu Yang}
+\MySlogan{Lead Scientist, Verifiable AI Lab @ Apodex}{\Letter~\href{mailto:kaiyuy@alumni.princeton.edu}{kaiyuy@alumni.princeton.edu}}{\href{https://yangky11.github.io}{https://yangky11.github.io}}
+
+
+\NewPart{Professional Appointments}{}
+
+% \WorkEntry{Math, Inc.}{Palo Alto, CA}{\emph{Research Lead} \hfill 12/2025 -- Present}{}
+
+\WorkEntry{Apodex}{Redwood City, CA}{\emph{Lead Scientist, Verifiable AI Lab} \hfill 03/2026 -- Present}{}
+
+\WorkEntry{Meta Fundamental AI Research (FAIR)}{New York, NY}{\emph{Research Scientist} \hfill 6/2024 -- 12/2025}{}
+
+\WorkEntry{California Institute of Technology}{Pasadena, CA}{\emph{Computing, Data, and Society Postdoctoral Fellow} \hfill 9/2022 -- 5/2024}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] Advisors: Yisong Yue and Pietro Perona
+\item[] Research collaborator: Swarat Chaudhuri
+\end{itemize}
+}
+
+%%% Education
+%%% ------------------------------------------------------------
+\NewPart{Education}{}
+
+\EducationEntry{Princeton University}{Princeton, NJ}{\emph{Ph.D. in Computer Science} \hfill 7/2022}
+{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] Advisor: Jia Deng
+\end{itemize}
+}
+
+\EducationEntry{University of Michigan}{Ann Arbor, MI}{\emph{M.S. in Computer Science and Engineering} \hfill 8/2018}
+{
+}
+
+
+\noindent \textbf{Tsinghua University} \hfill Beijing, China \par 
+		\noindent \emph{B.Eng. in Computer Science} 
+		\hfill 7/2016 \par
+		\noindent \emph{B.S. in Mathematics} \hfill 7/2016 \par
+		\noindent\hangindent=2em\hangafter=0 \small {}  
+		\normalsize \par
+
+
+% \EducationEntry{Technische Universität München}{Munich, Germany}{\emph{Exchange Student in Informatics} \hfill 4/2015 -- 8/2015}
+% {
+% }
+
+
+
+%%%
+\NewPart{Research Interests}{}
+Mathematical capabilities of large language models $\cdot$ Formal verification $\cdot$ Reliable long-horizon agents
+
+
+
+%%% Publications
+%%% ------------------------------------------------------------
+\NewPart{Publications}{}
+% \begin{enumerate}[leftmargin=37pt,labelsep=12pt]
+
+Google Scholar: \url{https://scholar.google.com/citations?user=FciCu4EAAAAJ}
+
+* Equal contribution. $\dagger$ Equal advising. 
+
+\begin{enumerate}[align=left,leftmargin=30pt,labelwidth=65pt,labelsep=11pt]
+
+% \item[Preprint] \Publication{\textbf{Learning to Disprove: Formal Counterexample Generation with Large Language\\ Models}}{Zenan Li, Zhaoyu Li, \underline{Kaiyu Yang}, Xiaoxing Ma, Zhendong Su.\\ \textit{In submission}, 2025}{}
+
+\item[Preprint] \Publication{\textbf{Argus: Evidence Assembly for Scalable Deep Research Agents}}{Zhen Zhang, Liangcai Su, Zhuo Chen, Xiang Lin, Haotian Xu, Simon Shaolei Du, \underline{Kaiyu Yang}, Bo An, Lidong Bing, Xinyu Wang.\\ \textit{In submission}, 2026}{}
+
+\item[Preprint] \Publication{\textbf{Lean Refactor: Multi-Objective Controllable Proof Optimization via Agentic Strategy Search}}{Jialin Lu, Soonho Kong, Rodrigo Stehling, \underline{Kaiyu Yang}, Zhangyang Wang, Weiran Sun, Wuyang Chen.\\ \textit{In submission}, 2026}{}
+
+
+\item[Preprint] \Publication{\textbf{$P^3$
+: Joint Program-and-Proof Planning\ for Verified Code Generation}}{Zenan Li, Ziran Yang, Peiyang Song, Zhaoyu Li, \underline{Kaiyu Yang}.\\ \textit{In submission}, 2026}{}
+
+
+\item[Preprint] \Publication{\textbf{Verify0: Can AI Agents Build Formally Verified Software Repositories?}}{Zhe Ye, Hantao Lou, Yuechun Sun, Peiyang Song, Zhengxu Yan, Timothe Kasriel, Qingyang Zhang, \underline{Kaiyu Yang}, Soonho Kong, Jingxuan He, Dawn Song.\\ \textit{In submission}, 2026}{}
+
+
+\item[Preprint] \Publication{\textbf{Euclid-Omni: A Unified Neuro-Symbolic Framework for Geometry Problem Solving}}{Zhaoyu Li, Hangrui Bi, Youyuan Zhang, Wenjie Ma, Zenan Li, Xujie Si, \underline{Kaiyu Yang}.\\ \textit{In submission}, 2025}{}
+
+
+\item[COLM 2026] \Publication{\textbf{Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art\\ Code Verification}}{Zenan Li*, Ziran Yang*, Deyuan (Mike) He, Haoyu Zhao, Andrew Zhao, Shange Tang, \underline{Kaiyu Yang}, Aarti Gupta, Zhendong Su, Chi Jin.\\ \textit{Conference on Language Modeling}, 2026}{https://arxiv.org/abs/2603.19329}
+
+\item[ICLR 2026] \Publication{\textbf{Lean Finder: Semantic Search for Mathlib That Understands User Intents}}{Jialin Lu, Kye Emond, \underline{Kaiyu Yang}, Swarat Chaudhuri, Weiran Sun, Wuyang Chen.\\ \textit{International Conference on Learning Representations}, 2026}{https://arxiv.org/abs/2510.15940}
+
+
+\item[ICLR 2026] \Publication{\textbf{ProofOptimizer: Training Language Models to Simplify Proofs without Human\\ Demonstrations}}{Alex Gu, Bartosz Piotrowski, Fabian Gloeckle, \underline{Kaiyu Yang}, Aram Markosyan.\\ \textit{International Conference on Learning Representations}, 2026}{https://proof-optimizer.github.io/}
+
+\item[ICLR 2026] \Publication{\textbf{Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction}}{Yong Lin*, Shange Tang*, Bohan Lyu*, Ziran Yang*, Jui-Hui Chung*, Haoyu Zhao*, Lai Jiang*, Yihan Geng*, Jiawei Ge, Jingruo Sun, Jiayun Wu, Jiri Gesi, Ximing Lu, David Acuna, \underline{Kaiyu Yang}, Hongzhou Lin*, Yejin Choi, Danqi Chen, Sanjeev Arora, Chi Jin*.\\ \textit{International Conference on Learning Representations}, 2026}{https://blog.goedel-prover.com/}
+
+\item[ICLR 2026] \Publication{\textbf{Verina: Benchmarking Verifiable Code Generation}}{Zhe Ye, Zhengxu Yan, Timothe Kasriel, Jingxuan He, \underline{Kaiyu Yang}, Dawn Song.\\ \textit{International Conference on Learning Representations}, 2026}{https://verina.io/}
+
+
+% \item[Preprint] \Publication{\textbf{Spectral Journey: How Transformers Predict the Shortest Path}}{Andrew Cohen, Andrey Gromov, \underline{Kaiyu Yang}, Yuandong Tian.\\ \textit{Preprint}, 2025}{https://arxiv.org/abs/2502.08794}
+
+\item[COLM 2025] \Publication{\textbf{Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving}}{Yong Lin*, Shange Tang*, Bohan Lyu, Jiayun Wu, Hongzhou Lin, \underline{Kaiyu Yang}, Jia Li, Mengzhou Xia, Danqi Chen, Sanjeev Arora, Chi Jin.\\ \textit{Conference on Language Modeling}, 2025}{https://blog.goedel-prover.com/}
+
+\item[{\parbox[t]{0.15\linewidth}{ICML 2025 \\ CACM 2025}}] \Publication{\textbf{Formal Mathematical Reasoning: A New Frontier in AI}}{\underline{Kaiyu Yang}, Gabriel Poesia, Jingxuan He, Wenda Li, Kristin Lauter, Swarat Chaudhuri, Dawn Song.\\ \textit{International Conference on Machine Learning (Position Papers Track)}, 2025, \textbf{Spotlight}\\ A separate version accepted to \textit{Communications of the ACM}}{https://arxiv.org/abs/2412.16075}
+
+\item[CAV 2025] \Publication{\textbf{PyEuclid: A Versatile Formal Plane Geometry System in Python}}{Zhaoyu Li*, Hangrui Bi*, Jialiang Sun*, Zenan Li, \underline{Kaiyu Yang}, Xujie Si.\\ \textit{International Conference on Computer-Aided Verification (Tool Papers Track)}, 2025}{https://link.springer.com/chapter/10.1007/978-3-031-98685-7_20}
+
+\item[ICLR 2025] \Publication{\textbf{Proving Olympiad Inequalities by Synergizing LLMs and Symbolic Reasoning}}{Zenan Li*, Zhaoyu Li*, Wen Tang, Xian Zhang, Yuan Yao, Xujie Si, Fan Yang, \underline{Kaiyu Yang}$\dagger$, Xiaoxing Ma$\dagger$.\\ \textit{International Conference on Learning Representations}, 2025}{https://arxiv.org/abs/2502.13834}
+
+\item[NeuS 2025] \Publication{\textbf{Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean}}{Peiyang Song, \underline{Kaiyu Yang}, Anima Anandkumar.\\ \textit{International Conference on
+Neuro-symbolic Systems}, 2025}{https://arxiv.org/abs/2404.12534}
+
+\item[NeurIPS 2024] \Publication{\textbf{SciInstruct: A Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models}}{Dan Zhang, Ziniu Hu, Sining Zhoubian, Zhengxiao Du, \underline{Kaiyu Yang}, Zihan Wang, Yisong Yue, Yuxiao Dong, Jie Tang.\\ \textit{Conference on Neural Information Processing Systems (Datasets \& Benchmarks Track)}, 2024}{https://arxiv.org/abs/2401.07950}
+
+\item[COLM 2024] \Publication{\textbf{A Survey on Deep Learning for Theorem Proving}}{Zhaoyu Li, Jialiang Sun, Logan Murphy, Qidong Su, Zenan Li, Xian Zhang, \underline{Kaiyu Yang}, Xujie Si.\\ \textit{Conference on Language Modeling}, 2024}{https://arxiv.org/abs/2404.09939}
+
+\item[ICML 2024] \Publication{\textbf{Autoformalizing Euclidean Geometry}}{Logan Murphy*, \underline{Kaiyu Yang*}, Jialiang Sun, Zhaoyu Li, Anima Anandkumar, Xujie Si. \\ \textit{International Conference on Machine Learning}, 2024}{https://arxiv.org/abs/2405.17216}
+
+\item[NeurIPS 2023] \Publication{\textbf{LeanDojo: Theorem Proving with Retrieval-Augmented Language Models}}{\underline{Kaiyu Yang}, Aidan Swope, Alex Gu, Rahul Chalamala, Peiyang Song, Shixing Yu, Saad Godil, Ryan Prenger, Anima Anandkumar.\\ \textit{Conference on Neural Information Processing Systems (Datasets \& Benchmarks Track)}, 2023, \textbf{Oral presentation}}{https://www.leandojo.org/}
+
+\item[CVPR 2023] \Publication{\textbf{Infinite Photorealistic Worlds using Procedural Generation}}{Alexander Raistrick*, Lahav Lipson*, Zeyu Ma*, Lingjie Mei, Mingzhe Wang, Yiming Zuo, Karhan Kayan, Hongyu Wen, Beining Han, Yihan Wang, Alejandro Newell, Hei Law, Ankit Goyal, \underline{Kaiyu Yang}, Jia Deng. \\ \textit{Conference on Computer Vision and Pattern Recognition}, 2023}{http://infinigen.org/}
+
+\item[TMLR 2023] \Publication{\textbf{Learning Symbolic Rules for Reasoning in Quasi-Natural Language}}{\underline{Kaiyu Yang} and Jia Deng.\\  \textit{Transactions on Machine Learning Research}, 2023}{https://arxiv.org/abs/2111.12038}
+
+\item[EMNLP 2022] \Publication{\textbf{Generating Natural Language Proofs with Verifier-Guided Search}}{\underline{Kaiyu Yang}, Jia Deng, Danqi Chen.\\ \textit{Conference on Empirical Methods in Natural Language Processing}, 2022, \textbf{Oral presentation}}{https://arxiv.org/abs/2205.12443}
+
+\item[ICML 2022] \Publication{\textbf{A Study of Face Obfuscation in ImageNet}}{\underline{Kaiyu Yang}, Jacqueline Yau, Li Fei-Fei, Jia Deng, Olga Russakovsky.\\ \textit{International Conference on Machine Learning}, 2022}{https://arxiv.org/abs/2103.06191}
+
+\item[NeurIPS 2020] \Publication{\textbf{Strongly Incremental Constituency Parsing with Graph Neural Networks}}{\underline{Kaiyu Yang} and Jia Deng.\\ \textit{Conference on Neural Information Processing Systems}, 2020}{https://arxiv.org/abs/2010.14568}
+
+\item[NeurIPS 2020] \Publication{\textbf{Rel3D: A Minimally Contrastive Benchmark for Grounding Spatial Relations in 3D}}{Ankit Goyal, \underline{Kaiyu Yang}, Dawei Yang, Jia Deng.\\ \textit{Conference on Neural Information Processing Systems}, 2020, \textbf{Spotlight}}{https://arxiv.org/abs/2012.01634}
+
+\item[FAT* 2020] \Publication{\textbf{Towards Fairer Datasets: Filtering and Balancing the Distribution of the People Subtree in the ImageNet Hierarchy}}{\underline{Kaiyu Yang}, Klint Qinami, Li Fei-Fei, Jia Deng, Olga Russakovsky.\\ \textit{Conference on Fairness, Accountability, and Transparency}, 2020}{https://arxiv.org/abs/1912.07726}
+
+\item[ICML 2019] \Publication{\textbf{Learning to Prove Theorems via Interacting with Proof Assistants}}{\underline{Kaiyu Yang} and Jia Deng.\\ \textit{International Conference on Machine Learning}, 2019}{https://arxiv.org/abs/1905.09381}
+
+\item[ICCV 2019] \Publication{\textbf{SpatialSense: An Adversarially Crowdsourced Benchmark for Spatial Relation\\ Recognition}}{\underline{Kaiyu Yang}, Olga Russakovsky, Jia Deng.\\ \textit{International Conference on Computer Vision}, 2019}{https://arxiv.org/abs/1908.02660}
+
+
+\item[ECCV 2016] \Publication{\textbf{Stacked Hourglass Networks for Human Pose Estimation}}{Alejandro Newell, \underline{Kaiyu Yang}, Jia Deng.\\ \textit{European Conference on Computer Vision}, 2016}{https://arxiv.org/abs/1603.06937}
+
+
+\end{enumerate}
+
+
+
+
+%%% Awards and Honors
+%%% ------------------------------------------------------------
+\NewPart{Awards and Grants}{}
+
+\AwardEntry{Neurosymbolic AI for Autonomy}{2023}{Co-authored proposal awarded by Caltech's Center for Autonomous Systems and Technologies}
+
+\AwardEntry{Siebel Scholar}{2022}{42 computer science graduate students awarded annually from selected institutions worldwide}
+
+\AwardEntry{Outstanding Reviewer}{2020, 2021}{Top 20\% at the Conference on Computer Vision and Pattern Recognition (CVPR)}
+
+% \AwardEntry{Google Cloud Research Credits}{2019}{Google Cloud Platform}
+
+% \AwardEntry{ICML Travel Award}{2019}{International Conference on Machine Learning (ICML)}
+
+% \AwardEntry{SEAS Travel Grant}{2019}{School of Engineering and Applied Science (SEAS), Princeton University}
+
+\AwardEntry{Outstanding Teaching Assistant Award}{2015, 2016}{Tsinghua University}
+
+% \AwardEntry{Undergraduate International Travel Grant}{2014}{China Scholarship Council}
+
+% \AwardEntry{Academic Achievement Award}{2012, 2014}{Tsinghua University}
+
+
+%%% Media
+%%% ------------------------------------------------------------
+\NewPart{Media}{}
+
+\MediaEntry{\href{https://www.scientificamerican.com/article/mathematicians-newest-assistants-are-artificially-intelligent/}{Mathematicians’ Newest Assistants Are Artificially Intelligent}}{2024}{Scientific American}
+
+\MediaEntry{\href{https://www.marktechpost.com/2023/07/01/can-llms-generate-mathematical-proofs-that-can-be-rigorously-checked-meet-leandojo-an-open-source-ai-playground-with-toolkits-benchmarks-and-models-for-large-language-models-to-prove-formal-theore/}{Can LLMs Generate Mathematical Proofs that can be Rigorously Checked?}}{2023}{MarkTechPost}
+
+\MediaEntry{\href{https://insights.princeton.edu/2022/01/tradeoff-privacy-algorithm-performance/}{Exploring the Tradeoff Between Privacy and Algorithm Performance}}{2022}{Princeton Insights}
+\MediaEntry{\href{https://engineering.princeton.edu/news/2020/02/12/researchers-devise-approach-reduce-biases-computer-vision-data-sets}{Researchers Devise Approach to Reduce Biases in Computer Vision Data Sets}}{2020}{Princeton Engineering News}
+\MediaEntry{\href{https://www.wired.com/story/ai-biased-how-scientists-trying-fix}{AI Is Biased. Here's How Scientists Are Trying to Fix It}}{2019}{Wired}
+
+
+%%% Talks
+%%% ------------------------------------------------------------
+
+\NewPart{Invited Talks}{}
+
+
+\TalkEntry{Formal Reasoning Meets LLMs: Towards AI for Mathematics and Verification}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] University of Southern California \hfill 11/2025
+\item[] Duke University \hfill 10/2025
+\item[] Georgia Institute of Technology \hfill 4/2025
+\item[] ICERM, Brown University \hfill 4/2025
+\item[] Simons Institute for the Theory of Computing \hfill 4/2025
+\item[] University of California, Berkeley \hfill 4/2025
+\item[] Rutgers University \hfill 4/2025
+\end{itemize}
+}
+
+\TalkEntry{Towards an AI Mathematician}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] Brown University \hfill 9/2024
+\item[] University of California, Los Angeles \hfill 5/2024
+\item[] University of Chicago \hfill 4/2024
+\item[] Meta FAIR \hfill 4/2024
+\item[] University of Texas, Austin \hfill 3/2024
+\end{itemize}
+}
+
+\TalkEntry{Towards Large Language Models as Copilots for Theorem Proving}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] Lean Together Annual Meeting \hfill 1/2024
+\end{itemize}
+}
+
+\TalkEntry{Theorem Proving via Machine Learning}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] Lean for the Curious Mathematician Colloquium \hfill 9/2023
+\end{itemize}
+}
+
+\TalkEntry{LeanDojo: Theorem Proving with Retrieval-Augmented Language Models}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] Conference on Neural Information Processing Systems (NeurIPS) Oral Presentation \hfill 12/2023
+\item[] Stanford Software Research Lunch \hfill 10/2023
+\item[] Conference on Artificial Intelligence and Theorem Proving (AITP) \hfill 9/2023
+\item[] Hoskinson Center for Formal Mathematics, CMU \hfill 5/2023
+\item[] Rutgers University \hfill 7/2023
+\end{itemize}
+}
+
+\TalkEntry{Neurosymbolic Reasoning, From Formal Logic to Natural Language}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] University of California, Los Angeles \hfill 2/2023
+\item[] University of California, Santa Barbara \hfill 11/2022
+\item[] University of Southern California \hfill 10/2022
+\end{itemize}
+}
+
+\TalkEntry{Teaching Machines to Reason Symbolically}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] OpenAI \hfill 3/2022
+\item[] Google \hfill  2/2022
+\item[] University of Pennsylvania \hfill 2/2022 
+\item[] NSF Expeditions ``Understanding the World Through Code'' \hfill 1/2022
+\item[] Caltech \hfill 1/2022
+\end{itemize}
+}
+
+\TalkEntry{Generating Natural Language Proofs with Verifier-Guided Search}{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] N2Formal Group, Google \hfill 7/2022
+\end{itemize}
+}
+
+%\TalkEntry{A Study of Face Obfuscation in ImageNet}{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] International Conference on Machine Learning (ICML) \hfill 7/2022 
+%\item[] NeurIPS Workshop on ``ImageNet: Past, Present, and Future'' \hfill 12/2021 
+%\item[] CVPR Workshop on ``Learning from Limited and Imperfect Data (L2ID)'' \hfill 6/2021
+%\end{itemize}
+%}
+
+%\TalkEntry{Learning Symbolic Rules for Reasoning in Quasi-Natural Language}{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] Princeton NLP Group \hfill 7/2021 
+%\end{itemize}
+%}
+
+%\TalkEntry{Towards Fairer Datasets: Filtering and Balancing the Distribution of the People Subtree in the ImageNet Hierarchy}{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] Conference on Fairness, Accountability, and Transparency (FAT*) \hfill 1/2020 
+%\end{itemize}
+%}
+
+
+%\TalkEntry{Learning to Prove Theorems via Interacting with Proof Assistants}{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] Princeton Programming Languages Group \hfill 10/2019 
+%\item[] International Conference on Machine Learning (ICML) \hfill 6/2019 
+%\end{itemize}
+%}
+
+
+\NewPart{Research Mentoring}{}
+% \AwardEntry{Bartosz Piotrowski}{2025 -- Present}{Postdoc @ Meta FAIR}
+\AwardEntry{Zhaoyu Li}{2025}{PhD student @ U of Toronto}
+\AwardEntry{Jiacheng Chen}{2024 -- 2025}{Undergrad @ South China University of Technology $\rightarrow$ PhD student @ CUHK}
+\AwardEntry{Peiyang Song}{2023 -- 2024}{Undergrad @ UCSB $\rightarrow$ Undergraduate @ Caltech}
+\AwardEntry{Rahul Chalamala}{2023}{Undergrad @ Caltech $\rightarrow$ Researcher @ Together AI}
+\AwardEntry{Shixing Yu}{2022 -- 2023}{Master's student @ UT Austin $\rightarrow$ PhD student @ Cornell}
+\AwardEntry{Gene Chou}{2021}{Undergrad @ Princeton $\rightarrow$ PhD student @ Cornell}
+\AwardEntry{Jacqueline Yau}{2019 -- 2020}{Master's student @ Stanford $\rightarrow$ PhD student @ UIUC}
+
+% Doctoral Dissertation
+% Ziyu Ye, "xxx"
+% Alex Gu, "xxx"
+
+\NewPart{Teaching Experience}{}
+
+\AwardEntry{\href{https://llmagents-learning.org/sp25}{Advanced Large Language Model Agents}}{Spring 2025}{Guest Co-instructor, UC Berkeley \& MOOC}
+\AwardEntry{\href{https://awesome-genai.github.io/}{AIST 5030: Generative Artificial Intelligence}}{Spring 2025}{Guest Lecturer, Chinese University of Hong Kong}
+\AwardEntry{\href{https://sites.google.com/view/cs-159-2024/home}{CS 159: Large Language Models for Reasoning}}{2024/5}{Guest Lecturer, Caltech}
+\AwardEntry{\href{https://nlp.cs.princeton.edu/cos484-sp21/}{COS 484/584: Natural Language Processing}}{2021/2 -- 2021/5}{Teaching Assistant, Princeton University}
+\AwardEntry{\href{https://dsa.cs.tsinghua.edu.cn/~deng/ds/index.htm}{Data Structures and Algorithms}}{2013/8 -- 2016/7}{Head Teaching Assistant, Tsinghua University}
+
+
+%%% Professional experience
+%%% ------------------------------------------------------------
+\NewPart{Service}{}
+
+\WorkEntry{Organizer}{}{
+\vspace{-5mm}
+}
+{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] 
+\href{https://mathai-2026.github.io/}{The 6th Workshop on Mathematical Reasoning and AI @ NeurIPS 2026}
+\item[] \href{https://mathai2025.github.io/}{The 5th Workshop on Mathematical Reasoning and AI @ NeurIPS 2025}
+\item[] \href{https://mathai2023.github.io/}{The 3rd Workshop on Mathematical Reasoning and AI @ NeurIPS 2023}
+\item[] \href{https://machine-learning-for-theorem-proving.github.io/}{Tutorial on Machine Learning for Theorem Proving @ NeurIPS 2023}
+\end{itemize}
+}
+
+\WorkEntry{Area Chair}{}{
+\vspace{-5mm}
+}
+{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] International Conference on Machine Learning (ICML), 2025 \& 2026
+\item[] Neural Information Processing Systems (NeurIPS), 2026
+\item[] European Conference on Computer Vision (ECCV), 2024
+\end{itemize}
+}
+
+\WorkEntry{Reviewer}{}{
+\vspace{-5mm}
+}
+{
+\begin{itemize}
+\setlength\itemsep{0.05em}
+\item[] National Science Foundation (NSF) Panel
+\item[] National Academies Workshop Proceedings: ``AI to Assist Mathematical Reasoning''
+\item[] European Research Council (ERC) Advanced Grant 
+\item[] International Conference on Machine Learning (ICML)
+\item[] Neural Information Processing Systems (NeurIPS)
+\item[] International Conference on Learning Representations (ICLR)
+\item[] Journal of Machine Learning Research (JMLR)
+\item[] IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
+% \item[] ACM Transactions on Programming Languages and Systems (TOPLAS)
+\item[] Computer Vision and Pattern Recognition (CVPR)
+\item[] International Conference on Computer Vision (ICCV)
+\item[] European Conference on Computer Vision (ECCV)
+% \item[] Nature Human Behaviour
+\end{itemize}
+}
+
+%\WorkEntry{Volunteer}{}{
+%\vspace{-5mm}
+%}
+%{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] Neural Information Processing Systems (NeurIPS)
+%\end{itemize}
+%}
+
+%\WorkEntry{Session Chair}{}{
+%\vspace{-5mm}
+%}
+%{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] Caltech SURF Seminar Day
+%\end{itemize}
+%}
+
+%\WorkEntry{Committee Member}{}{
+%\vspace{-5mm}
+%}
+%{
+%\begin{itemize}
+%\setlength\itemsep{0.05em}
+%\item[] Caltech CMS Graduate Admission Committee
+%\end{itemize}
+%}
+
+\iffalse
+\NewPart{References}{}
+
+\begin{minipage}[t]{0.5\textwidth}
+\textbf{Jeremy Avigad} \\
+Professor \\
+Department of Philosophy \\
+Carnegie Mellon University \\
+\Letter~\href{mailto:avigad@cmu.edu}{avigad@cmu.edu}\\
+\end{minipage}
+\begin{minipage}[t]{0.5\textwidth}
+\textbf{Swarat Chaudhuri} \\
+Professor \\
+Department of Computer Science \\
+University of Texas at Austin \\
+\Letter~\href{mailto:swarat@cs.utexas.edu}{swarat@cs.utexas.edu}\\
+\end{minipage}
+
+
+\vspace{4mm}
+\noindent 
+\begin{minipage}[t]{0.5\textwidth}
+\textbf{Jia Deng} \\
+Professor \\
+Department of Computer Science \\
+Princeton University \\
+\Letter~\href{mailto:jiadeng@princeton.edu}{jiadeng@princeton.edu}\\
+\end{minipage}
+\begin{minipage}[t]{0.5\textwidth}
+\textbf{Dawn Song} \\
+Professor \\
+Computer Science Division \\
+University of California, Berkeley \\
+\Letter~\href{mailto:dawnsong@cs.berkeley.edu}{dawnsong@cs.berkeley.edu}\\
+\end{minipage}
+
+\vspace{4mm}
+\noindent 
+\begin{minipage}[t]{0.5\textwidth}
+\textbf{Sean Welleck} \\
+Assistant Professor \\
+School of Computer Science \\
+Carnegie Mellon University \\
+\Letter~\href{mailto:wellecks@cmu.edu}{wellecks@cmu.edu}\\
+\end{minipage}
+\fi
+
+\end{document}
