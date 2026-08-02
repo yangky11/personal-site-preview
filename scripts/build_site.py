@@ -50,26 +50,15 @@ def head(title: str, description: str, canonical: str, page: str) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Literata:opsz,wght@7..72,500;7..72,600&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css?v=4">
+  <link rel="stylesheet" href="stylesheet.css?v=5">
 </head>"""
 
 
-def site_header(active: str) -> str:
-    def nav_link(href: str, label: str, name: str) -> str:
-        current = ' aria-current="page"' if active == name and "#" not in href else ""
-        return f'<a href="{href}"{current}>{label}</a>'
-
-    home_href = "index.html"
+def site_header() -> str:
     return f"""<a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell nav-wrap">
-      <a class="wordmark" href="{home_href}" aria-label="Kaiyu Yang, home"><span aria-hidden="true">KY</span><span>Kaiyu Yang</span></a>
-      <nav aria-label="Primary navigation">
-        {nav_link('index.html#research', 'Research', 'home')}
-        {nav_link('index.html#selected-work', 'Selected work', 'home')}
-        {nav_link('archive.html', 'Research record', 'record')}
-        <a href="data/Kaiyu_Yang_Resume.pdf">CV</a>
-      </nav>
+      <a class="wordmark" href="index.html">Kaiyu Yang</a>
     </div>
   </header>"""
 
@@ -169,16 +158,17 @@ def render_home() -> str:
     description = "Kaiyu Yang leads the Verifiable AI Lab at Apodex, building mathematical capabilities and verification for reliable AI systems."
     return f"""{head('Kaiyu Yang — Verifiable AI', description, 'https://yangky11.github.io/', '')}
 <body class="home-page" data-preview="true">
-  {site_header('home')}
+  {site_header()}
   <main id="main">
     <section class="hero shell" aria-labelledby="page-title">
       <div class="hero-copy">
-        <h1 id="page-title">Kaiyu Yang <span aria-hidden="true">/</span> <span lang="zh-Hans">杨凯峪</span></h1>
-        <p class="role">Lead Scientist, Verifiable AI Lab at <a href="https://www.apodex.ai/">Apodex</a></p>
+        <h1 id="page-title">Kaiyu Yang <span class="chinese-name" lang="zh-Hans">杨凯峪</span></h1>
+        <p class="role">Lead Scientist, <a href="https://www.apodex.ai/">Apodex</a></p>
         <p class="thesis">Building capable AI that can be trusted.</p>
         <p class="lede">I lead a team developing mathematical reasoning across the model stack and verification for training infrastructure and long-horizon agents.</p>
         <div class="profile-links" aria-label="Profile links">
-          <a href="data/Kaiyu_Yang_Resume.pdf">Professional résumé<span aria-hidden="true">↗</span></a>
+          <a href="data/Kaiyu_Yang_Resume.pdf">Résumé<span aria-hidden="true">↗</span></a>
+          <a href="data/Kaiyu_Yang_Academic_CV.pdf">CV<span aria-hidden="true">↗</span></a>
           <a href="https://scholar.google.com/citations?user=FciCu4EAAAAJ">Google Scholar<span aria-hidden="true">↗</span></a>
           <a href="https://github.com/yangky11">GitHub<span aria-hidden="true">↗</span></a>
           <a href="mailto:kaiyuy@alumni.princeton.edu">Email<span aria-hidden="true">↗</span></a>
@@ -226,10 +216,10 @@ def render_home() -> str:
           <h2 id="background-title">Background</h2>
         </div>
         <ol class="compact-timeline">
-          <li><span>Now</span><div><strong>Apodex</strong><p>Lead Scientist, Verifiable AI Lab</p></div></li>
-          <li><span>2024–25</span><div><strong>Meta FAIR</strong><p>Research Scientist</p></div></li>
-          <li><span>2022–24</span><div><strong>Caltech</strong><p>Computing, Data, and Society Postdoctoral Fellow</p></div></li>
-          <li><span>PhD 2022</span><div><strong>Princeton</strong><p>Computer Science</p></div></li>
+          <li><span>Now</span><div><strong>Lead Scientist</strong><p>Apodex</p></div></li>
+          <li><span>2024–25</span><div><strong>Research Scientist</strong><p>Meta FAIR</p></div></li>
+          <li><span>2022–24</span><div><strong>Computing, Data, and Society Postdoctoral Fellow</strong><p>Caltech</p></div></li>
+          <li><span>2022</span><div><strong>PhD, Computer Science</strong><p>Princeton</p></div></li>
         </ol>
       </div>
     </section>
@@ -289,7 +279,7 @@ def render_archive() -> str:
     description = "Kaiyu Yang’s complete research record: publications, systems, talks, teaching, mentoring, service, and professional timeline."
     return f"""{head('Research record — Kaiyu Yang', description, 'https://yangky11.github.io/archive.html', 'archive.html')}
 <body class="record-page" data-preview="true">
-  {site_header('record')}
+  {site_header()}
   <main id="main">
     <section class="record-hero shell" aria-labelledby="record-title">
       <div>
@@ -298,7 +288,7 @@ def render_archive() -> str:
         <p class="lede">Publications, open-source systems, talks, teaching, mentoring, service, and the professional history behind my current work.</p>
       </div>
       <div class="cv-downloads" aria-label="Curriculum vitae downloads">
-        <a href="data/Kaiyu_Yang_Resume.pdf"><strong>Professional résumé</strong><span>2 pages · default CV</span></a>
+        <a href="data/Kaiyu_Yang_Resume.pdf"><strong>Résumé</strong><span>2 pages</span></a>
         <a href="data/Kaiyu_Yang_Academic_CV.pdf"><strong>Academic CV</strong><span>Complete scholarly record</span></a>
       </div>
     </section>
@@ -416,12 +406,12 @@ def render_archive() -> str:
             <p class="meta-label">Background</p>
             <h2 id="timeline-title">Professional timeline</h2>
             <ul class="detail-list timeline-list">
-              <li><span>2026–present</span><p><strong>Apodex</strong><br>Lead Scientist, Verifiable AI Lab</p></li>
-              <li><span>2024–25</span><p><strong>Meta Fundamental AI Research</strong><br>Research Scientist</p></li>
-              <li><span>2022–24</span><p><strong>California Institute of Technology</strong><br>Computing, Data, and Society Postdoctoral Fellow<br>Advisors: <a href="https://www.yisongyue.com/">Yisong Yue</a> and <a href="https://www.eas.caltech.edu/people/perona">Pietro Perona</a>. Research collaborator: <a href="https://www.cs.utexas.edu/~swarat/">Swarat Chaudhuri</a>.</p></li>
-              <li><span>2022</span><p><strong>Princeton University</strong><br>PhD in Computer Science. PhD advisor: <a href="https://www.cs.princeton.edu/~jiadeng/">Jia Deng</a>.</p></li>
-              <li><span>2018</span><p><strong>University of Michigan</strong><br>MS in Computer Science and Engineering</p></li>
-              <li><span>2016</span><p><strong>Tsinghua University</strong><br>BEng in Computer Science; BS in Mathematics</p></li>
+              <li><span>2026–present</span><p><strong>Lead Scientist, Verifiable AI Lab</strong><br>Apodex</p></li>
+              <li><span>2024–25</span><p><strong>Research Scientist</strong><br>Meta Fundamental AI Research</p></li>
+              <li><span>2022–24</span><p><strong>Computing, Data, and Society Postdoctoral Fellow</strong><br>California Institute of Technology<br>Advisors: <a href="https://www.yisongyue.com/">Yisong Yue</a> and <a href="https://www.eas.caltech.edu/people/perona">Pietro Perona</a>. Research collaborator: <a href="https://www.cs.utexas.edu/~swarat/">Swarat Chaudhuri</a>.</p></li>
+              <li><span>2022</span><p><strong>PhD in Computer Science</strong><br>Princeton University. PhD advisor: <a href="https://www.cs.princeton.edu/~jiadeng/">Jia Deng</a>.</p></li>
+              <li><span>2018</span><p><strong>MS in Computer Science and Engineering</strong><br>University of Michigan</p></li>
+              <li><span>2016</span><p><strong>BEng in Computer Science; BS in Mathematics</strong><br>Tsinghua University</p></li>
             </ul>
           </section>
         </div>

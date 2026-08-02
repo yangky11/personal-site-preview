@@ -164,9 +164,18 @@ for path in ROOT.glob("*.html"):
         errors.append(f"{path.name}: stale favicon or production analytics reference")
 
 home_text = (ROOT / "index.html").read_text()
-for discarded_label in (">Problem<", ">System<", ">Evidence<", "evidence-line"):
+for discarded_label in (
+    ">Problem<",
+    ">System<",
+    ">Evidence<",
+    "evidence-line",
+    ">KY<",
+    "Professional résumé",
+    ">Lead Scientist, Verifiable AI Lab at",
+    "<nav",
+):
     if discarded_label in home_text:
-        errors.append(f"index.html: discarded pitch-deck label remains: {discarded_label}")
+        errors.append(f"index.html: discarded interface text remains: {discarded_label}")
 
 for forbidden in ("favicon.ico", "android-chrome-192x192.png", "android-chrome-512x512.png"):
     if (ROOT / "images" / forbidden).exists():
