@@ -112,6 +112,16 @@ if len(ids) != len(set(ids)):
     errors.append("structured record: duplicate publication IDs")
 if sum(bool(item["featured"]) for item in publications) != 6:
     errors.append("structured record: expected six featured works")
+expected_featured = ["leandojo", "goedel", "goedel2", "verina", "leaneuclid", "coqgym"]
+actual_featured = [
+    item["id"]
+    for item in sorted(
+        (publication for publication in publications if publication["featured"]),
+        key=lambda publication: publication["featured_detail"]["order"],
+    )
+]
+if actual_featured != expected_featured:
+    errors.append(f"structured record: featured priority mismatch: {actual_featured}")
 for publication in (item for item in publications if item["featured"]):
     detail = publication.get("featured_detail", {})
     missing_detail = {"order", "title", "citation", "summary"} - set(detail)

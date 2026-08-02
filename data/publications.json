@@ -102,13 +102,7 @@
     "programs": [
       "verification"
     ],
-    "featured": true,
-    "featured_detail": {
-      "order": 1,
-      "title": "Goedel-Code-Prover",
-      "citation": "2026 · COLM",
-      "summary": "Decomposes code-verification goals into simpler subgoals, then uses one policy for decomposition and proof completion."
-    }
+    "featured": false
   },
   {
     "id": "goedel2",
@@ -233,7 +227,7 @@
     ],
     "featured": true,
     "featured_detail": {
-      "order": 2,
+      "order": 3,
       "title": "Goedel-Prover-V2",
       "citation": "2026 · ICLR",
       "summary": "Trains open theorem provers through progressively harder synthetic problems, compiler-guided self-correction, and model averaging."
@@ -426,13 +420,7 @@
     "programs": [
       "verification"
     ],
-    "featured": true,
-    "featured_detail": {
-      "order": 6,
-      "title": "ProofOptimizer",
-      "citation": "2026 · ICLR",
-      "summary": "Trains a Lean proof simplifier with expert iteration and reinforcement learning, using the verifier as the training signal."
-    }
+    "featured": false
   },
   {
     "id": "verify0",
@@ -549,7 +537,7 @@
     ],
     "featured": true,
     "featured_detail": {
-      "order": 3,
+      "order": 4,
       "title": "Verina",
       "citation": "2026 · ICLR",
       "summary": "Provides 189 manually curated Lean tasks for evaluating code, specification, and proof generation—separately and together."
@@ -656,13 +644,7 @@
     "programs": [
       "mathematical-capabilities"
     ],
-    "featured": true,
-    "featured_detail": {
-      "order": 5,
-      "title": "Formal Mathematical Reasoning",
-      "citation": "2025 · ICML spotlight / CACM",
-      "summary": "Makes the case for proof assistants as both correctness guarantees and automatic feedback for AI in mathematics."
-    }
+    "featured": false
   },
   {
     "id": "goedel",
@@ -745,7 +727,13 @@
     "programs": [
       "mathematical-capabilities"
     ],
-    "featured": false
+    "featured": true,
+    "featured_detail": {
+      "order": 2,
+      "title": "Goedel-Prover",
+      "citation": "2025 · COLM",
+      "summary": "Built an open Lean theorem prover around 1.64 million autoformalized statements, establishing the first Goedel model line."
+    }
   },
   {
     "id": "leancopilot",
@@ -978,7 +966,13 @@
     "programs": [
       "mathematical-capabilities"
     ],
-    "featured": false
+    "featured": true,
+    "featured_detail": {
+      "order": 5,
+      "title": "LeanEuclid",
+      "citation": "2024 · ICML",
+      "summary": "Introduced principled evaluation for autoformalized statements and a framework that fills gaps in informal geometric proofs."
+    }
   },
   {
     "id": "ntp-survey",
@@ -1300,10 +1294,10 @@
     ],
     "featured": true,
     "featured_detail": {
-      "order": 4,
+      "order": 1,
       "title": "LeanDojo",
       "citation": "2023 · NeurIPS oral",
-      "summary": "Opened Lean repositories to programmatic interaction, premise retrieval, training, and reproducible evaluation."
+      "summary": "Introduced the first open infrastructure for training and evaluating LLM theorem provers in Lean, now used across academic and industrial systems."
     }
   },
   {
@@ -1681,7 +1675,13 @@
     "programs": [
       "verification"
     ],
-    "featured": false
+    "featured": true,
+    "featured_detail": {
+      "order": 6,
+      "title": "CoqGym",
+      "citation": "2019 · ICML",
+      "summary": "Introduced the first large-scale dataset and learning environment for neural theorem proving in a proof assistant."
+    }
   },
   {
     "id": "spatialsense",

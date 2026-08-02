@@ -37,41 +37,41 @@ URL_REPLACEMENTS = {
 }
 
 FEATURED = {
-    "goedel-code-prover": {
+    "leandojo": {
         "order": 1,
-        "title": "Goedel-Code-Prover",
-        "citation": "2026 · COLM",
-        "summary": "Decomposes code-verification goals into simpler subgoals, then uses one policy for decomposition and proof completion.",
+        "title": "LeanDojo",
+        "citation": "2023 · NeurIPS oral",
+        "summary": "Introduced the first open infrastructure for training and evaluating LLM theorem provers in Lean, now used across academic and industrial systems.",
+    },
+    "goedel": {
+        "order": 2,
+        "title": "Goedel-Prover",
+        "citation": "2025 · COLM",
+        "summary": "Built an open Lean theorem prover around 1.64 million autoformalized statements, establishing the first Goedel model line.",
     },
     "goedel2": {
-        "order": 2,
+        "order": 3,
         "title": "Goedel-Prover-V2",
         "citation": "2026 · ICLR",
         "summary": "Trains open theorem provers through progressively harder synthetic problems, compiler-guided self-correction, and model averaging.",
     },
     "verina": {
-        "order": 3,
+        "order": 4,
         "title": "Verina",
         "citation": "2026 · ICLR",
         "summary": "Provides 189 manually curated Lean tasks for evaluating code, specification, and proof generation—separately and together.",
     },
-    "leandojo": {
-        "order": 4,
-        "title": "LeanDojo",
-        "citation": "2023 · NeurIPS oral",
-        "summary": "Opened Lean repositories to programmatic interaction, premise retrieval, training, and reproducible evaluation.",
-    },
-    "formal-mathematical-reasoning": {
+    "leaneuclid": {
         "order": 5,
-        "title": "Formal Mathematical Reasoning",
-        "citation": "2025 · ICML spotlight / CACM",
-        "summary": "Makes the case for proof assistants as both correctness guarantees and automatic feedback for AI in mathematics.",
+        "title": "LeanEuclid",
+        "citation": "2024 · ICML",
+        "summary": "Introduced principled evaluation for autoformalized statements and a framework that fills gaps in informal geometric proofs.",
     },
-    "proofoptimizer": {
+    "coqgym": {
         "order": 6,
-        "title": "ProofOptimizer",
-        "citation": "2026 · ICLR",
-        "summary": "Trains a Lean proof simplifier with expert iteration and reinforcement learning, using the verifier as the training signal.",
+        "title": "CoqGym",
+        "citation": "2019 · ICML",
+        "summary": "Introduced the first large-scale dataset and learning environment for neural theorem proving in a proof assistant.",
     },
 }
 
