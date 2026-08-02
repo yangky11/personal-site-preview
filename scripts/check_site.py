@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -58,6 +59,13 @@ class PageParser(HTMLParser):
 
 errors: list[str] = []
 pages: dict[Path, PageParser] = {}
+tracked_result = subprocess.run(
+    ["git", "-C", str(ROOT), "ls-files"],
+    capture_output=True,
+    text=True,
+    check=False,
+)
+tracked_files = set(tracked_result.stdout.splitlines()) if tracked_result.returncode == 0 else None
 for path in HTML_FILES:
     parser = PageParser()
     parser.feed(path.read_text())
@@ -86,6 +94,10 @@ for source, parser in pages.items():
         if not target.exists():
             errors.append(f"{source.name}: missing local target {ref}")
             continue
+        if tracked_files is not None and target.is_file():
+            relative_target = target.relative_to(ROOT).as_posix()
+            if relative_target not in tracked_files:
+                errors.append(f"{source.name}: local target is not tracked for deployment: {ref}")
         if parsed.fragment and target.suffix in {".html", ""}:
             target_html = target if target.suffix == ".html" else target / "index.html"
             target_parser = pages.get(target_html)
