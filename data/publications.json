@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "argus",
+    "aliases": [],
+    "year": 2026,
+    "title": "Argus: Evidence Assembly for Scalable Deep Research Agents",
+    "title_url": "",
+    "authors": [
+      {
+        "name": "Zhen Zhang"
+      },
+      {
+        "name": "Liangcai Su"
+      },
+      {
+        "name": "Zhuo Chen"
+      },
+      {
+        "name": "Xiang Lin"
+      },
+      {
+        "name": "Haotian Xu"
+      },
+      {
+        "name": "Simon Shaolei Du"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Bo An"
+      },
+      {
+        "name": "Lidong Bing"
+      },
+      {
+        "name": "Xinyu Wang"
+      }
+    ],
+    "venue": "Preprint",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "goedel-code-prover",
+    "aliases": [],
+    "year": 2026,
+    "title": "Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art Code Verification",
+    "title_url": "https://arxiv.org/abs/2603.19329",
+    "authors": [
+      {
+        "name": "Zenan Li",
+        "note": "*"
+      },
+      {
+        "name": "Ziran Yang",
+        "note": "*"
+      },
+      {
+        "name": "Deyuan He"
+      },
+      {
+        "name": "Haoyu Zhao"
+      },
+      {
+        "name": "Andrew Zhao"
+      },
+      {
+        "name": "Shange Tang"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Aarti Gupta"
+      },
+      {
+        "name": "Zhendong Su"
+      },
+      {
+        "name": "Chi Jin"
+      }
+    ],
+    "venue": "COLM",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [
+      {
+        "label": "paper",
+        "url": "https://arxiv.org/abs/2603.19329"
+      }
+    ],
+    "programs": [
+      "verification"
+    ],
+    "featured": true,
+    "featured_detail": {
+      "order": 1,
+      "problem": "Verified code generation",
+      "system": "Hierarchical proof search",
+      "evidence": "COLM 2026 · paper"
+    }
+  },
+  {
+    "id": "goedel2",
+    "aliases": [],
+    "year": 2026,
+    "title": "Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction",
+    "title_url": "https://blog.goedel-prover.com/",
+    "authors": [
+      {
+        "name": "Yong Lin",
+        "url": "https://linyongver.github.io/Website/",
+        "note": "*"
+      },
+      {
+        "name": "Shange Tang",
+        "url": "https://shangetang.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Bohan Lyu",
+        "url": "https://bohanlyu.com/",
+        "note": "*"
+      },
+      {
+        "name": "Ziran Yang",
+        "url": "https://ziranyang0.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Jui-Hui Chung",
+        "url": "https://web.math.princeton.edu/~jc1220/",
+        "note": "*"
+      },
+      {
+        "name": "Haoyu Zhao",
+        "url": "https://hyzhao.me/",
+        "note": "*"
+      },
+      {
+        "name": "Lai Jiang",
+        "url": "https://jianglai-0023.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Yihan Geng",
+        "url": "https://scholar.google.com/citations?user=9jts-VQAAAAJ&hl=zh-CN",
+        "note": "*"
+      },
+      {
+        "name": "Jiawei Ge",
+        "url": "https://jiaweige0416.github.io/"
+      },
+      {
+        "name": "Jingruo Sun",
+        "url": "https://jingruo.github.io/"
+      },
+      {
+        "name": "Jiayun Wu",
+        "url": "https://www.linkedin.com/in/jiayun-wu-4aa86323a"
+      },
+      {
+        "name": "Jiri Gesi",
+        "url": "https://jirigesi.github.io/"
+      },
+      {
+        "name": "David Acuna",
+        "url": "https://www.cs.toronto.edu/~davidj/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Hongzhou Lin",
+        "url": "http://www.hongzhoulin.com/",
+        "note": "*"
+      },
+      {
+        "name": "Yejin Choi",
+        "url": "https://yejinc.github.io/"
+      },
+      {
+        "name": "Danqi Chen",
+        "url": "https://www.cs.princeton.edu/~danqic/"
+      },
+      {
+        "name": "Sanjeev Arora",
+        "url": "https://www.cs.princeton.edu/~arora/"
+      },
+      {
+        "name": "Chi Jin",
+        "url": "https://sites.google.com/view/cjin/home",
+        "note": "*"
+      }
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "distinctions": [],
+    "summary_html": "Our Goedel-Prover-V2 doubled the SOTA Pass@32 performance on PutnamBench with a 20x smaller model.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/goedel2.png",
+        "alt": "Project image for Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2508.03613"
+      },
+      {
+        "label": "project",
+        "url": "https://blog.goedel-prover.com/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Goedel-LM/Goedel-Prover-V2"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": true,
+    "featured_detail": {
+      "order": 2,
+      "problem": "Formal theorem proving",
+      "system": "Data synthesis + self-correction",
+      "evidence": "ICLR 2026 · open code"
+    }
+  },
+  {
+    "id": "lean-refactor",
+    "aliases": [],
+    "year": 2026,
+    "title": "Lean Refactor: Multi-Objective Controllable Proof Optimization via Agentic Strategy Search",
+    "title_url": "",
+    "authors": [
+      {
+        "name": "Jialin Lu"
+      },
+      {
+        "name": "Soonho Kong"
+      },
+      {
+        "name": "Rodrigo Stehling"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Zhangyang Wang"
+      },
+      {
+        "name": "Weiran Sun"
+      },
+      {
+        "name": "Wuyang Chen"
+      }
+    ],
+    "venue": "Preprint",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "leanfinder",
+    "aliases": [],
+    "year": 2026,
+    "title": "Lean Finder: Semantic Search for Mathlib That Understands User Intents",
+    "title_url": "https://huggingface.co/spaces/delta-lab-ai/Lean-Finder",
+    "authors": [
+      {
+        "name": "Jialin Lu",
+        "url": "https://mikeljl.github.io/"
+      },
+      {
+        "name": "Kye Emond",
+        "url": "https://scholar.google.com/citations?user=1Q1pIwwAAAAJ&hl=en"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Swarat Chaudhuri",
+        "url": "https://www.cs.utexas.edu/~swarat/"
+      },
+      {
+        "name": "Weiran Sun",
+        "url": "https://weiran-sun.github.io/"
+      },
+      {
+        "name": "Wuyang Chen",
+        "url": "https://delta-lab-ai.github.io/"
+      }
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "distinctions": [],
+    "summary_html": "We present Lean Finder, a semantic search engine for Lean and mathlib that understands and aligns with the intents of mathematicians.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/leanfinder.jpg",
+        "alt": "Project image for Lean Finder: Semantic Search for Mathlib That Understands User Intents"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2510.15940"
+      },
+      {
+        "label": "project",
+        "url": "https://huggingface.co/spaces/delta-lab-ai/Lean-Finder"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "p3",
+    "aliases": [],
+    "year": 2026,
+    "title": "P³: Joint Program-and-Proof Planning for Verified Code Generation",
+    "title_url": "",
+    "authors": [
+      {
+        "name": "Zenan Li"
+      },
+      {
+        "name": "Ziran Yang"
+      },
+      {
+        "name": "Peiyang Song"
+      },
+      {
+        "name": "Zhaoyu Li"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      }
+    ],
+    "venue": "Preprint",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [],
+    "programs": [
+      "verification"
+    ],
+    "featured": false
+  },
+  {
+    "id": "proofoptimizer",
+    "aliases": [],
+    "year": 2026,
+    "title": "ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations",
+    "title_url": "https://proof-optimizer.github.io/",
+    "authors": [
+      {
+        "name": "Alex Gu",
+        "url": "https://minimario.github.io/"
+      },
+      {
+        "name": "Bartosz Piotrowski",
+        "url": "https://www.bartosz.cc/"
+      },
+      {
+        "name": "Fabian Gloeckle",
+        "url": "https://faabian.github.io/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Aram Markosyan",
+        "url": "https://www.markosyanaram.com/"
+      }
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "distinctions": [],
+    "summary_html": "LLMs trained with reinforcement learning often produce formal proofs that are correct but excessively long and opaque. We introduce ProofOptimizer, a system that automatically shortens and cleans up these proofs while preserving correctness. It reduces proof length by up to 87% on MiniF2F and 57% on PutnamBench, making formal proofs more readable and revealing clearer mathematical insights.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/proofoptimizer-1.png",
+        "alt": "Project image for ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations",
+        "hover_src": "images/proofoptimizer-2.png"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2510.15700"
+      },
+      {
+        "label": "project",
+        "url": "https://proof-optimizer.github.io/"
+      },
+      {
+        "label": "demo",
+        "url": "https://proof-optimizer.github.io/demo.html"
+      }
+    ],
+    "programs": [
+      "verification"
+    ],
+    "featured": true,
+    "featured_detail": {
+      "order": 6,
+      "problem": "Long, opaque formal proofs",
+      "system": "Verifier-guided proof simplification",
+      "evidence": "ICLR 2026 · public demo"
+    }
+  },
+  {
+    "id": "verify0",
+    "aliases": [],
+    "year": 2026,
+    "title": "Verify0: Can AI Agents Build Formally Verified Software Repositories?",
+    "title_url": "",
+    "authors": [
+      {
+        "name": "Zhe Ye"
+      },
+      {
+        "name": "Hantao Lou"
+      },
+      {
+        "name": "Yuechun Sun"
+      },
+      {
+        "name": "Peiyang Song"
+      },
+      {
+        "name": "Zhengxu Yan"
+      },
+      {
+        "name": "Timothe Kasriel"
+      },
+      {
+        "name": "Qingyang Zhang"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Soonho Kong"
+      },
+      {
+        "name": "Jingxuan He"
+      },
+      {
+        "name": "Dawn Song"
+      }
+    ],
+    "venue": "Preprint",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [],
+    "programs": [
+      "verification"
+    ],
+    "featured": false
+  },
+  {
+    "id": "verina",
+    "aliases": [],
+    "year": 2026,
+    "title": "Verina: Benchmarking Verifiable Code Generation",
+    "title_url": "https://verina.io/",
+    "authors": [
+      {
+        "name": "Zhe Ye",
+        "url": "https://github.com/leaferx"
+      },
+      {
+        "name": "Zhengxu Yan"
+      },
+      {
+        "name": "Jingxuan He",
+        "url": "https://jxhe.info/"
+      },
+      {
+        "name": "Timothe Kasriel"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Dawn Song",
+        "url": "https://dawnsong.io/"
+      }
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "distinctions": [],
+    "summary_html": "We introduce Verina (<u>Veri</u>fiable Code Generation Are<u>na</u>), a high-quality benchmark for <em>verifiable</em> code generation (joint generation of code, specifications, and proofs) in Lean",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/verina.png",
+        "alt": "Project image for Verina: Benchmarking Verifiable Code Generation"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2505.23135"
+      },
+      {
+        "label": "project",
+        "url": "https://verina.io/"
+      },
+      {
+        "label": "data",
+        "url": "https://huggingface.co/datasets/sunblaze-ucb/verina"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/sunblaze-ucb/verina"
+      }
+    ],
+    "programs": [
+      "verification"
+    ],
+    "featured": true,
+    "featured_detail": {
+      "order": 3,
+      "problem": "Verifiable code generation",
+      "system": "Code–specification–proof benchmark",
+      "evidence": "ICLR 2026 · data + code"
+    }
+  },
+  {
+    "id": "euclid-omni",
+    "aliases": [],
+    "year": 2025,
+    "title": "Euclid-Omni: A Unified Neuro-Symbolic Framework for Geometry Problem Solving",
+    "title_url": "",
+    "authors": [
+      {
+        "name": "Zhaoyu Li"
+      },
+      {
+        "name": "Hangrui Bi"
+      },
+      {
+        "name": "Youyuan Zhang"
+      },
+      {
+        "name": "Wenjie Ma"
+      },
+      {
+        "name": "Zenan Li"
+      },
+      {
+        "name": "Xujie Si"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      }
+    ],
+    "venue": "Preprint",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "formal-mathematical-reasoning",
+    "aliases": [],
+    "year": 2025,
+    "title": "Formal Mathematical Reasoning: A New Frontier in AI",
+    "title_url": "https://arxiv.org/abs/2412.16075",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Gabriel Poesia",
+        "url": "https://gpoesia.com/"
+      },
+      {
+        "name": "Jingxuan He",
+        "url": "https://jxhe.info/"
+      },
+      {
+        "name": "Wenda Li",
+        "url": "https://wenda302.github.io/"
+      },
+      {
+        "name": "Kristin Lauter",
+        "url": "https://ai.meta.com/people/786716476205590/kristin-e-lauter/"
+      },
+      {
+        "name": "Swarat Chaudhuri",
+        "url": "https://www.cs.utexas.edu/~swarat/"
+      },
+      {
+        "name": "Dawn Song",
+        "url": "https://dawnsong.io/"
+      }
+    ],
+    "venue": "International Conference on Machine Learning (ICML), Position Papers Track",
+    "distinctions": [
+      "Spotlight; Separate version accepted to Communications of the ACM"
+    ],
+    "summary_html": "This position paper advocates for formal mathematical reasoning, i.e., mathematical reasoning grounded in formal systems such as proof assistants. It is complementary to the informal approach (training LLMs on mathematical texts) and is arguably indispensable for advancing AI4Math to the next level.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/formal-mathematical-reasoning.png",
+        "alt": "Project image for Formal Mathematical Reasoning: A New Frontier in AI"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2412.16075"
+      },
+      {
+        "label": "cacm",
+        "url": "https://cacm.acm.org/research/formal-reasoning-meets-llms-toward-ai-for-mathematics-and-verification/"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": true,
+    "featured_detail": {
+      "order": 5,
+      "problem": "The correctness bottleneck",
+      "system": "A formal-reasoning research agenda",
+      "evidence": "ICML 2025 spotlight · CACM"
+    }
+  },
+  {
+    "id": "goedel",
+    "aliases": [],
+    "year": 2025,
+    "title": "Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving",
+    "title_url": "https://goedel-lm.github.io/",
+    "authors": [
+      {
+        "name": "Yong Lin",
+        "url": "https://linyongver.github.io/Website/",
+        "note": "*"
+      },
+      {
+        "name": "Shange Tang",
+        "url": "https://shangetang.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Bohan Lyu",
+        "url": "https://bohanlyu.com/"
+      },
+      {
+        "name": "Jiayun Wu",
+        "url": "https://www.linkedin.com/in/jiayun-wu-4aa86323a"
+      },
+      {
+        "name": "Hongzhou Lin",
+        "url": "http://www.hongzhoulin.com/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Li"
+      },
+      {
+        "name": "Mengzhou Xia",
+        "url": "https://xiamengzhou.github.io/"
+      },
+      {
+        "name": "Danqi Chen",
+        "url": "https://www.cs.princeton.edu/~danqic/"
+      },
+      {
+        "name": "Sanjeev Arora",
+        "url": "https://www.cs.princeton.edu/~arora/"
+      },
+      {
+        "name": "Chi Jin",
+        "url": "https://sites.google.com/view/cjin/home"
+      }
+    ],
+    "venue": "Conference on Language Modeling (COLM)",
+    "distinctions": [],
+    "summary_html": "We introduce Goedel-Prover, an open-source, state-of-the-art LLM for automated theorem proving in Lean. The key is to synthesize 1.64 million formal statements through autoformalization.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/goedel-1.png",
+        "alt": "Project image for Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving",
+        "hover_src": "images/goedel-2.png"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2502.07640"
+      },
+      {
+        "label": "project",
+        "url": "https://goedel-lm.github.io/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Goedel-LM/Goedel-Prover"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "leancopilot",
+    "aliases": [],
+    "year": 2025,
+    "title": "Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean",
+    "title_url": "https://arxiv.org/abs/2404.12534",
+    "authors": [
+      {
+        "name": "Peiyang Song",
+        "url": "https://peiyang-song.github.io/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Anima Anandkumar",
+        "url": "https://neuroscience.caltech.edu/people/anima-anandkumar"
+      }
+    ],
+    "venue": "International Conference on Neuro-symbolic Systems (NeuS)",
+    "distinctions": [],
+    "summary_html": "We introduce a framework for running neural network inference directly in Lean. It enables programmers to build various LLM-based proof automation tools that integrate seamlessly into the workflow of Lean users, including tools for suggesting proof steps and completing intermediate proof goals using LLMs.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/lean_copilot-2.png",
+        "alt": "Project image for Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean",
+        "hover_src": "images/lean_copilot-1.png"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2404.12534"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/lean-dojo/LeanCopilot"
+      },
+      {
+        "label": "demo",
+        "url": "https://youtu.be/OxFcZU5ihBk"
+      },
+      {
+        "label": "talk",
+        "url": "https://www.youtube.com/watch?v=7NAIXBANSj4"
+      },
+      {
+        "label": "media",
+        "url": "https://www.scientificamerican.com/article/mathematicians-newest-assistants-are-artificially-intelligent/"
+      }
+    ],
+    "programs": [
+      "verification"
+    ],
+    "featured": false
+  },
+  {
+    "id": "lips",
+    "aliases": [],
+    "year": 2025,
+    "title": "Proving Olympiad Inequalities by Synergizing LLMs and Symbolic Reasoning",
+    "title_url": "https://arxiv.org/abs/2502.13834",
+    "authors": [
+      {
+        "name": "Zenan Li",
+        "url": "https://lizn-zn.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Zhaoyu Li",
+        "url": "https://www.zhaoyu-li.com/",
+        "note": "*"
+      },
+      {
+        "name": "Wen Tang"
+      },
+      {
+        "name": "Xian Zhang"
+      },
+      {
+        "name": "Yuan Yao"
+      },
+      {
+        "name": "Xujie Si",
+        "url": "https://www.cs.toronto.edu/~six/"
+      },
+      {
+        "name": "Fan Yang"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true,
+        "note": "†"
+      },
+      {
+        "name": "Xiaoxing Ma",
+        "url": "https://ics.nju.edu.cn/people/xiaoxingma/",
+        "note": "†"
+      }
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "distinctions": [],
+    "summary_html": "To prove inequalities in math competitions, we analyze and distill human techniques into scaling and rewriting, which are well-suited for symbolic methods and LLMs respectively. By integrating LLMs with domain-specific mathematical insights, our approach substantially outperforms existing methods.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/lips-1.png",
+        "alt": "Project image for Proving Olympiad Inequalities by Synergizing LLMs and Symbolic Reasoning",
+        "hover_src": "images/lips-2.png"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2502.13834"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/Lizn-zn/NeqLIPS"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pyeuclid",
+    "aliases": [],
+    "year": 2025,
+    "title": "PyEuclid: A Versatile Formal Plane Geometry System in Python",
+    "title_url": "https://link.springer.com/chapter/10.1007/978-3-031-98685-7_20",
+    "authors": [
+      {
+        "name": "Zhaoyu Li",
+        "note": "*"
+      },
+      {
+        "name": "Hangrui Bi",
+        "note": "*"
+      },
+      {
+        "name": "Jialiang Sun",
+        "note": "*"
+      },
+      {
+        "name": "Zenan Li"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Xujie Si"
+      }
+    ],
+    "venue": "CAV tools",
+    "distinctions": [],
+    "summary_html": "",
+    "media": [],
+    "artifacts": [
+      {
+        "label": "paper",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-031-98685-7_20"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "leaneuclid",
+    "aliases": [],
+    "year": 2024,
+    "title": "Autoformalizing Euclidean Geometry",
+    "title_url": "https://arxiv.org/abs/2405.17216",
+    "authors": [
+      {
+        "name": "Logan Murphy",
+        "url": "https://www.cs.toronto.edu/~lmurphy/",
+        "note": "*"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true,
+        "note": "*"
+      },
+      {
+        "name": "Jialiang Sun",
+        "url": "https://www.linkedin.com/in/jack-sun-2741711b5/?originalSubdomain=ca"
+      },
+      {
+        "name": "Zhaoyu Li",
+        "url": "https://www.zhaoyu-li.com/"
+      },
+      {
+        "name": "Anima Anandkumar",
+        "url": "https://neuroscience.caltech.edu/people/anima-anandkumar"
+      },
+      {
+        "name": "Xujie Si",
+        "url": "https://www.cs.toronto.edu/~six/"
+      }
+    ],
+    "venue": "International Conference on Machine Learning (ICML)",
+    "distinctions": [],
+    "summary_html": "We release <em>LeanEuclid</em>, a benchmark for testing autoformalization, consisting of Euclid's <em>Elements</em> (Book I) manually formalized in Lean. It is challenging for state-of-the-art LLMs like GPT-4V. Furthermore, the process of constructing LeanEuclid has uncovered intriguing ambiguities in Euclid's original works.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/lean_euclid-2.png",
+        "alt": "Project image for Autoformalizing Euclidean Geometry",
+        "hover_src": "images/lean_euclid-1.png"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2405.17216"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/loganrjmurphy/LeanEuclid"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "ntp-survey",
+    "aliases": [
+      "ntp_survey"
+    ],
+    "year": 2024,
+    "title": "A Survey on Deep Learning for Theorem Proving",
+    "title_url": "https://arxiv.org/abs/2404.09939",
+    "authors": [
+      {
+        "name": "Zhaoyu Li",
+        "url": "https://www.zhaoyu-li.com/"
+      },
+      {
+        "name": "Jialiang Sun",
+        "url": "https://www.linkedin.com/in/jack-sun-2741711b5/?originalSubdomain=ca"
+      },
+      {
+        "name": "Logan Murphy",
+        "url": "https://www.cs.toronto.edu/~lmurphy/"
+      },
+      {
+        "name": "Qidong Su",
+        "url": "https://www.cs.toronto.edu/~qdsu/"
+      },
+      {
+        "name": "Zenan Li",
+        "url": "https://scholar.google.com/citations?user=eu4eqTcAAAAJ&hl=zh-CN"
+      },
+      {
+        "name": "Xian Zhang",
+        "url": "https://www.microsoft.com/en-us/research/people/zhxian/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Xujie Si",
+        "url": "https://www.cs.toronto.edu/~six/"
+      }
+    ],
+    "venue": "Conference on Language Modeling (COLM)",
+    "distinctions": [],
+    "summary_html": "We present the first comprehensive survey of deep learning for theorem proving and autoformalization.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/ntp_survey.jpg",
+        "alt": "Project image for A Survey on Deep Learning for Theorem Proving"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2404.09939"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/zhaoyu-li/DL4TP"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "sciglm",
+    "aliases": [],
+    "year": 2024,
+    "title": "SciInstruct: a Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models",
+    "title_url": "https://arxiv.org/abs/2401.07950",
+    "authors": [
+      {
+        "name": "Dan Zhang",
+        "url": "https://zhangdan0602.github.io/"
+      },
+      {
+        "name": "Ziniu Hu",
+        "url": "https://acbull.github.io/"
+      },
+      {
+        "name": "Sining Zhoubian"
+      },
+      {
+        "name": "Zhengxiao Du",
+        "url": "https://zxdu.xyz/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Zihan Wang"
+      },
+      {
+        "name": "Yisong Yue",
+        "url": "http://www.yisongyue.com/"
+      },
+      {
+        "name": "Yuxiao Dong",
+        "url": "https://keg.cs.tsinghua.edu.cn/yuxiao/"
+      },
+      {
+        "name": "Jie Tang",
+        "url": "https://keg.cs.tsinghua.edu.cn/jietang/"
+      }
+    ],
+    "venue": "Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
+    "distinctions": [],
+    "summary_html": "We curated <em>SciInstruct</em>, a diverse and high-quality dataset of college-level mathematics, physics, chemistry, and formal proofs. Using SciInstruct to finetune the ChatGLM family of LLMs, we introduce <em>SciGLM</em>, a suite of scientific language models for college-level mathematical/scientific reasoning.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/sciglm-1.png",
+        "alt": "Project image for SciInstruct: a Self-Reflective Instruction Annotated Dataset for Training Scientific Language Models"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2401.07950"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/THUDM/SciGLM"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "infinigen",
+    "aliases": [],
+    "year": 2023,
+    "title": "Infinite Photorealistic Worlds using Procedural Generation",
+    "title_url": "https://infinigen.org/",
+    "authors": [
+      {
+        "name": "Alexander Raistrick",
+        "url": "https://araistrick.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Lahav Lipson",
+        "url": "https://www.lahavlipson.com/",
+        "note": "*"
+      },
+      {
+        "name": "Zeyu Ma",
+        "url": "https://mazeyu.github.io/",
+        "note": "*"
+      },
+      {
+        "name": "Lingjie Mei",
+        "url": "https://www.cs.princeton.edu/~lm5483/"
+      },
+      {
+        "name": "Mingzhe Wang",
+        "url": "https://wmzhere.github.io/"
+      },
+      {
+        "name": "Yiming Zuo",
+        "url": "https://zuoym15.github.io/"
+      },
+      {
+        "name": "Karhan Kayan",
+        "url": "https://kkayan.com/"
+      },
+      {
+        "name": "Hongyu Wen",
+        "url": "https://hermera.github.io/"
+      },
+      {
+        "name": "Beining Han"
+      },
+      {
+        "name": "Yihan Wang"
+      },
+      {
+        "name": "Alejandro Newell",
+        "url": "https://www.alejandronewell.com/"
+      },
+      {
+        "name": "Hei Law",
+        "url": "https://heilaw.github.io/"
+      },
+      {
+        "name": "Ankit Goyal",
+        "url": "https://imankgoyal.github.io/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "distinctions": [],
+    "summary_html": "Data drives progress in computer vision. We introduce <em>Infinigen</em>: a generator of unlimited high-quality 3D data. 100% procedural, no external assets, no AI. Free and open source.",
+    "media": [
+      {
+        "kind": "video",
+        "src": "images/infinigen.mp4",
+        "alt": "Video preview for Infinite Photorealistic Worlds using Procedural Generation"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2306.09310"
+      },
+      {
+        "label": "project",
+        "url": "https://infinigen.org/"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/infinigen"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "leandojo",
+    "aliases": [],
+    "year": 2023,
+    "title": "LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
+    "title_url": "https://leandojo.org/leandojo",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Aidan Swope",
+        "url": "https://aidanswope.com/about"
+      },
+      {
+        "name": "Alex Gu",
+        "url": "https://minimario.github.io/"
+      },
+      {
+        "name": "Rahul Chalamala",
+        "url": "https://rchalamala.github.io/"
+      },
+      {
+        "name": "Peiyang Song",
+        "url": "https://peiyang-song.github.io/"
+      },
+      {
+        "name": "Shixing Yu",
+        "url": "https://billysx.github.io/"
+      },
+      {
+        "name": "Saad Godil",
+        "url": "https://www.linkedin.com/in/saad-godil-9728353/"
+      },
+      {
+        "name": "Ryan Prenger",
+        "url": "https://www.linkedin.com/in/ryan-prenger-18797ba1/"
+      },
+      {
+        "name": "Anima Anandkumar",
+        "url": "https://neuroscience.caltech.edu/people/anima-anandkumar"
+      }
+    ],
+    "venue": "Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track",
+    "distinctions": [
+      "Oral presentation"
+    ],
+    "summary_html": "Can LLMs generate mathematical proofs that can be rigorously checked? We release <em>LeanDojo</em>: an open-source playground consisting of toolkits, benchmarks, and models for LLMs to prove formal theorems in the Lean proof assistant.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/leandojo-2.jpg",
+        "alt": "Project image for LeanDojo: Theorem Proving with Retrieval-Augmented Language Models",
+        "hover_src": "images/leandojo-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2306.15626"
+      },
+      {
+        "label": "project",
+        "url": "https://leandojo.org/leandojo"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/orgs/lean-dojo"
+      },
+      {
+        "label": "talk",
+        "url": "https://www.youtube.com/watch?v=qvaR_VXB4fA&feature=youtu.be"
+      },
+      {
+        "label": "slides",
+        "url": "data/LeanDojo_slides.pdf"
+      },
+      {
+        "label": "media",
+        "url": "https://www.marktechpost.com/2023/07/01/can-llms-generate-mathematical-proofs-that-can-be-rigorously-checked-meet-leandojo-an-open-source-ai-playground-with-toolkits-benchmarks-and-models-for-large-language-models-to-prove-formal-theore/"
+      }
+    ],
+    "programs": [
+      "verification"
+    ],
+    "featured": true,
+    "featured_detail": {
+      "order": 4,
+      "problem": "Proof search in Lean",
+      "system": "Toolkit, benchmark, and models",
+      "evidence": "NeurIPS 2023 oral · open source"
+    }
+  },
+  {
+    "id": "metaqnl",
+    "aliases": [],
+    "year": 2023,
+    "title": "Learning Symbolic Rules for Reasoning in Quasi-Natural Language",
+    "title_url": "https://arxiv.org/abs/2111.12038",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "Transactions on Machine Learning Research (TMLR)",
+    "distinctions": [],
+    "summary_html": "We propose <em>MetaQNL</em>, a symbolic \"Quasi-Natural\" language that can express both formal logic and natural language. Instead of manually constructing MetaQNL rules, we propose <em>MetaInduce</em>: an algorithm for learning rules from data.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/metaqnl-2.jpg",
+        "alt": "Project image for Learning Symbolic Rules for Reasoning in Quasi-Natural Language",
+        "hover_src": "images/metaqnl-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2111.12038"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/MetaQNL"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "imagenet-privacy",
+    "aliases": [],
+    "year": 2022,
+    "title": "A Study of Face Obfuscation in ImageNet",
+    "title_url": "http://image-net.org/face-obfuscation",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jacqueline Yau",
+        "url": "https://www.linkedin.com/in/jacqueline-yau-836b0a132"
+      },
+      {
+        "name": "Li Fei-Fei",
+        "url": "https://profiles.stanford.edu/fei-fei-li"
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      },
+      {
+        "name": "Olga Russakovsky",
+        "url": "https://www.cs.princeton.edu/~olgarus/"
+      }
+    ],
+    "venue": "International Conference on Machine Learning (ICML)",
+    "distinctions": [],
+    "summary_html": "We annotate human faces in ImageNet and obfuscate them for privacy protection. We show that face obfuscation does not hurt image classification and transfer learning.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/imagenet_privacy-2.jpg",
+        "alt": "Project image for A Study of Face Obfuscation in ImageNet",
+        "hover_src": "images/imagenet_privacy-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2103.06191"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princetonvisualai/imagenet-face-obfuscation"
+      },
+      {
+        "label": "slides",
+        "url": "data/imagenet_privacy_slides.pdf"
+      },
+      {
+        "label": "talk",
+        "url": "https://youtu.be/VnszYe8abRs?t=889"
+      },
+      {
+        "label": "project",
+        "url": "http://image-net.org/face-obfuscation"
+      },
+      {
+        "label": "media",
+        "url": "https://insights.princeton.edu/2022/01/tradeoff-privacy-algorithm-performance"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nlproofs",
+    "aliases": [],
+    "year": 2022,
+    "title": "Generating Natural Language Proofs with Verifier-Guided Search",
+    "title_url": "https://arxiv.org/abs/2205.12443",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      },
+      {
+        "name": "Danqi Chen",
+        "url": "https://www.cs.princeton.edu/~danqic/"
+      }
+    ],
+    "venue": "Empirical Methods in Natural Language Processing (EMNLP)",
+    "distinctions": [
+      "Oral presentation"
+    ],
+    "summary_html": "We introduce <em>NLProofS</em> (<u>N</u>atural <u>L</u>anguage <u>Proof</u> <u>S</u>earch) for multi-step logical reasoning in natural language. Given a hypothesis and a set of supporting facts, it generates a proof tree indicating how to derive the hypothesis from supporting facts.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/nlproofs-2.jpg",
+        "alt": "Project image for Generating Natural Language Proofs with Verifier-Guided Search",
+        "hover_src": "images/nlproofs-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2205.12443"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-nlp/NLProofS"
+      },
+      {
+        "label": "slides",
+        "url": "data/nlproofs_slides.pdf"
+      }
+    ],
+    "programs": [
+      "mathematical-capabilities"
+    ],
+    "featured": false
+  },
+  {
+    "id": "attach-juxtapose",
+    "aliases": [],
+    "year": 2020,
+    "title": "Strongly Incremental Constituency Parsing with Graph Neural Networks",
+    "title_url": "https://arxiv.org/abs/2010.14568",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "Neural Information Processing Systems (NeurIPS)",
+    "distinctions": [],
+    "summary_html": "We propose a novel transition-based constituency parser named <em>Attach-Juxtapose</em>, inspired by how humans perform parsing.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/attach_juxtapose-2.jpg",
+        "alt": "Project image for Strongly Incremental Constituency Parsing with Graph Neural Networks",
+        "hover_src": "images/attach_juxtapose-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2010.14568"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/attach-juxtapose-parser"
+      },
+      {
+        "label": "slides",
+        "url": "data/parsing_neurips_slides.pdf"
+      },
+      {
+        "label": "talk",
+        "url": "https://crossminds.ai/video/strongly-incremental-constituency-parsing-with-graph-neural-networks-606fee03f43a7f2f827c13c3/"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "imagenet-fairness",
+    "aliases": [],
+    "year": 2020,
+    "title": "Filtering and Balancing the Distribution of the People Subtree in the ImageNet Hierarchy",
+    "title_url": "https://arxiv.org/abs/1912.07726",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Klint Qinami",
+        "url": "https://www.linkedin.com/in/klint-qinami/"
+      },
+      {
+        "name": "Li Fei-Fei",
+        "url": "https://profiles.stanford.edu/fei-fei-li"
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      },
+      {
+        "name": "Olga Russakovsky",
+        "url": "https://www.cs.princeton.edu/~olgarus/"
+      }
+    ],
+    "venue": "Conference on Fairness, Accountability, and Transparency (FAT*)",
+    "distinctions": [],
+    "summary_html": "We reveal and mitigate fairness issues of ImageNet, filtering its concept vocabulary and balancing its representation of various demographic groups in images.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/imagenet_fairness-2.jpg",
+        "alt": "Project image for Filtering and Balancing the Distribution of the People Subtree in the ImageNet Hierarchy",
+        "hover_src": "images/imagenet_fairness-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/1912.07726"
+      },
+      {
+        "label": "slides",
+        "url": "data/imagenet_debias_fat_slides.pdf"
+      },
+      {
+        "label": "talk",
+        "url": "https://www.youtube.com/watch?v=MLaqxuNtgAo"
+      },
+      {
+        "label": "blog",
+        "url": "http://image-net.org/update-sep-17-2019"
+      },
+      {
+        "label": "media",
+        "url": "https://www.wired.com/story/ai-biased-how-scientists-trying-fix"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "rel3d",
+    "aliases": [],
+    "year": 2020,
+    "title": "Rel3D: A Minimally Contrastive Benchmark for Grounding Spatial Relations in 3D",
+    "title_url": "https://arxiv.org/abs/2012.01634",
+    "authors": [
+      {
+        "name": "Ankit Goyal",
+        "url": "https://imankgoyal.github.io/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Dawei Yang",
+        "url": "http://www-personal.umich.edu/~ydawei/"
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "Neural Information Processing Systems (NeurIPS)",
+    "distinctions": [
+      "Spotlight"
+    ],
+    "summary_html": "We propose <em>Minimally Contrastive Data Collection</em>: a novel crowdsourcing method for reducing dataset bias. And we use it to construct Rel3D—the first large-scale, human-annotated dataset for grounding spatial relations in 3D.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/rel3d.gif",
+        "alt": "Project image for Rel3D: A Minimally Contrastive Benchmark for Grounding Spatial Relations in 3D"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/2012.01634"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/Rel3D"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "coqgym",
+    "aliases": [],
+    "year": 2019,
+    "title": "Learning to Prove Theorems via Interacting with Proof Assistants",
+    "title_url": "https://arxiv.org/abs/1905.09381",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "International Conference on Machine Learning (ICML)",
+    "distinctions": [],
+    "summary_html": "We introduce CoqGym, one of the first and largest datasets for theorem proving in proof assistants, and ASTactic, a deep learning prover generating tactics as programs.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/coqgym-2.jpg",
+        "alt": "Project image for Learning to Prove Theorems via Interacting with Proof Assistants",
+        "hover_src": "images/coqgym-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/1905.09381"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/CoqGym"
+      },
+      {
+        "label": "slides",
+        "url": "data/coq_icml_slides.pdf"
+      }
+    ],
+    "programs": [
+      "verification"
+    ],
+    "featured": false
+  },
+  {
+    "id": "spatialsense",
+    "aliases": [],
+    "year": 2019,
+    "title": "SpatialSense: An Adversarially Crowdsourced Benchmark for Spatial Relation Recognition",
+    "title_url": "https://arxiv.org/abs/1908.02660",
+    "authors": [
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Olga Russakovsky",
+        "url": "https://www.cs.princeton.edu/~olgarus/"
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "International Conference on Computer Vision (ICCV)",
+    "distinctions": [],
+    "summary_html": "We propose <em>Adversarial Crowdsourcing</em> to reduce dataset bias and use it to construct SpatialSense, a challenging dataset for recognizing spatial relations in images.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/spatialsense-2.jpg",
+        "alt": "Project image for SpatialSense: An Adversarially Crowdsourced Benchmark for Spatial Relation Recognition",
+        "hover_src": "images/spatialsense-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/1908.02660"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/SpatialSense"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "hourglass",
+    "aliases": [],
+    "year": 2016,
+    "title": "Stacked Hourglass Networks for Human Pose Estimation",
+    "title_url": "https://arxiv.org/abs/1603.06937",
+    "authors": [
+      {
+        "name": "Alejandro Newell",
+        "url": "https://www.alejandronewell.com/"
+      },
+      {
+        "name": "Kaiyu Yang",
+        "self": true
+      },
+      {
+        "name": "Jia Deng",
+        "url": "https://www.cs.princeton.edu/~jiadeng/"
+      }
+    ],
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "distinctions": [],
+    "summary_html": "We introduce <em>Stacked Hourglass Networks</em>—one of the most popular architectures for human pose estimation, object detection, and more.",
+    "media": [
+      {
+        "kind": "image",
+        "src": "images/hourglass-2.jpg",
+        "alt": "Project image for Stacked Hourglass Networks for Human Pose Estimation",
+        "hover_src": "images/hourglass-1.jpg"
+      }
+    ],
+    "artifacts": [
+      {
+        "label": "arxiv",
+        "url": "https://arxiv.org/abs/1603.06937"
+      },
+      {
+        "label": "code",
+        "url": "https://github.com/princeton-vl/pose-hg-train"
+      }
+    ],
+    "programs": [
+      "earlier-research"
+    ],
+    "featured": false
+  }
+]
