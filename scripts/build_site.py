@@ -13,15 +13,6 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLICATIONS = json.loads((ROOT / "data/publications.json").read_text())
 PREVIEW_ROOT = "https://yangky11.github.io/personal-site-preview/"
 
-FEATURED_SUMMARIES = {
-    "goedel-code-prover": "A proof-search system for producing code together with machine-checkable correctness arguments.",
-    "goedel2": "An open theorem-proving model built around scaffolded data synthesis and iterative self-correction.",
-    "verina": "A benchmark for the joint generation of code, specifications, and proofs in Lean.",
-    "leandojo": "An open environment that connects Lean repositories, retrieval, training data, and learned proof search.",
-    "formal-mathematical-reasoning": "A research agenda for AI systems whose mathematical outputs can be checked by formal proof assistants.",
-    "proofoptimizer": "A verifier-guided system that makes correct formal proofs shorter, clearer, and easier to inspect.",
-}
-
 ARTIFACT_LABELS = {
     "arxiv": "arXiv",
     "cacm": "CACM",
@@ -59,7 +50,7 @@ def head(title: str, description: str, canonical: str, page: str) -> str:
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Literata:opsz,wght@7..72,500;7..72,600&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css?v=3">
+  <link rel="stylesheet" href="stylesheet.css?v=4">
 </head>"""
 
 
@@ -150,18 +141,16 @@ def featured_rows() -> str:
     for publication in featured:
         detail = publication["featured_detail"]
         links = artifact_links(publication)
+        featured_title = e(detail["title"])
+        if publication["title_url"]:
+            featured_title = f'<a href="{e(publication["title_url"])}">{featured_title}</a>'
         rows.append(f"""<article class="system-row" id="{e(publication['id'])}">
+          <p class="system-meta">{e(detail['citation'])}</p>
           <div class="system-heading">
-            <p class="system-meta">{e(venue_line(publication))}</p>
-            <h3>{title_markup(publication)}</h3>
-            <p>{e(FEATURED_SUMMARIES[publication['id']])}</p>
-            <div class="artifact-links">{links}</div>
+            <h3>{featured_title}</h3>
+            <p>{e(detail['summary'])}</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>{e(detail['problem'])}</dd></div>
-            <div><dt>System</dt><dd>{e(detail['system'])}</dd></div>
-            <div><dt>Evidence</dt><dd>{e(detail['evidence'])}</dd></div>
-          </dl>
+          <div class="artifact-links">{links}</div>
         </article>""")
     return "\n".join(rows)
 
@@ -187,7 +176,7 @@ def render_home() -> str:
         <h1 id="page-title">Kaiyu Yang <span aria-hidden="true">/</span> <span lang="zh-Hans">杨凯峪</span></h1>
         <p class="role">Lead Scientist, Verifiable AI Lab at <a href="https://www.apodex.ai/">Apodex</a></p>
         <p class="thesis">Building capable AI that can be trusted.</p>
-        <p class="lede">I lead a small team working across the full stack of mathematical reasoning—from pre-training and mid-training to post-training and agents—and on verification, from formally verified training infrastructure to efficient, reliable verifiers for long-horizon agents.</p>
+        <p class="lede">I lead a team developing mathematical reasoning across the model stack and verification for training infrastructure and long-horizon agents.</p>
         <div class="profile-links" aria-label="Profile links">
           <a href="data/Kaiyu_Yang_Resume.pdf">Professional résumé<span aria-hidden="true">↗</span></a>
           <a href="https://scholar.google.com/citations?user=FciCu4EAAAAJ">Google Scholar<span aria-hidden="true">↗</span></a>
@@ -197,41 +186,33 @@ def render_home() -> str:
       </div>
       <figure class="portrait">
         <img src="images/kaiyu-yang.webp" width="176" height="220" alt="Portrait of Kaiyu Yang">
-        <figcaption>Redwood City, California</figcaption>
       </figure>
     </section>
 
     <section class="section section-tinted" id="research" aria-labelledby="research-title">
       <div class="shell">
         <div class="section-intro">
-          <p class="meta-label">Research programs</p>
-          <h2 id="research-title">Capability and assurance, developed together.</h2>
-          <p>Two connected programs define the lab’s work: improve what models can do, and make consequential outputs easier to verify.</p>
+          <h2 id="research-title">Research</h2>
         </div>
         <div class="program-grid">
           <article class="program program-math">
-            <p class="program-label"><span aria-hidden="true"></span>Mathematical capabilities</p>
-            <h3>Reasoning across the model stack</h3>
-            <p>Full-stack model development for mathematical reasoning, spanning data, pre-training, mid-training, post-training, inference, and agents.</p>
+            <h3>Mathematical capabilities</h3>
+            <p>We develop mathematical reasoning across pre-training, mid-training, post-training, inference, and agents.</p>
           </article>
           <article class="program program-verification">
-            <p class="program-label"><span aria-hidden="true"></span>Verification</p>
-            <h3>Systems worthy of reliance</h3>
-            <p>Formal verification for training infrastructure and verifier-driven agents that remain efficient and reliable across long-horizon tasks.</p>
+            <h3>Verification</h3>
+            <p>We apply formal methods to training infrastructure and build verifiers that make long-horizon agents more reliable and efficient.</p>
           </article>
         </div>
         <aside class="current-note" aria-label="Current work note">
-          <p class="meta-label">Current work</p>
-          <p>I also contributed to <a href="https://www.apodex.ai/">Apodex 1.0</a>, a verification-centric system for deep research.</p>
+          <p><a href="https://www.apodex.ai/">Apodex 1.0</a> is a verification-centric system for deep research; I contributed to its first release.</p>
         </aside>
       </div>
     </section>
 
     <section class="section shell" id="selected-work" aria-labelledby="selected-title">
       <div class="section-intro selected-intro">
-        <p class="meta-label">Representative systems</p>
         <h2 id="selected-title">Selected work</h2>
-        <p>Public systems and research artifacts spanning model capability, formal methods, and reliable agents.</p>
       </div>
       <div class="system-list">
         {featured_rows()}
@@ -242,8 +223,7 @@ def render_home() -> str:
     <section class="section section-tinted" aria-labelledby="background-title">
       <div class="shell background-grid">
         <div class="section-intro">
-          <p class="meta-label">Background</p>
-          <h2 id="background-title">Research, systems, and leadership.</h2>
+          <h2 id="background-title">Background</h2>
         </div>
         <ol class="compact-timeline">
           <li><span>Now</span><div><strong>Apodex</strong><p>Lead Scientist, Verifiable AI Lab</p></div></li>

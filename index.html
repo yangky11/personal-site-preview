@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Literata:opsz,wght@7..72,500;7..72,600&amp;family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="stylesheet.css?v=3">
+  <link rel="stylesheet" href="stylesheet.css?v=4">
 </head>
 <body class="home-page" data-preview="true">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -43,7 +43,7 @@
         <h1 id="page-title">Kaiyu Yang <span aria-hidden="true">/</span> <span lang="zh-Hans">杨凯峪</span></h1>
         <p class="role">Lead Scientist, Verifiable AI Lab at <a href="https://www.apodex.ai/">Apodex</a></p>
         <p class="thesis">Building capable AI that can be trusted.</p>
-        <p class="lede">I lead a small team working across the full stack of mathematical reasoning—from pre-training and mid-training to post-training and agents—and on verification, from formally verified training infrastructure to efficient, reliable verifiers for long-horizon agents.</p>
+        <p class="lede">I lead a team developing mathematical reasoning across the model stack and verification for training infrastructure and long-horizon agents.</p>
         <div class="profile-links" aria-label="Profile links">
           <a href="data/Kaiyu_Yang_Resume.pdf">Professional résumé<span aria-hidden="true">↗</span></a>
           <a href="https://scholar.google.com/citations?user=FciCu4EAAAAJ">Google Scholar<span aria-hidden="true">↗</span></a>
@@ -53,120 +53,82 @@
       </div>
       <figure class="portrait">
         <img src="images/kaiyu-yang.webp" width="176" height="220" alt="Portrait of Kaiyu Yang">
-        <figcaption>Redwood City, California</figcaption>
       </figure>
     </section>
 
     <section class="section section-tinted" id="research" aria-labelledby="research-title">
       <div class="shell">
         <div class="section-intro">
-          <p class="meta-label">Research programs</p>
-          <h2 id="research-title">Capability and assurance, developed together.</h2>
-          <p>Two connected programs define the lab’s work: improve what models can do, and make consequential outputs easier to verify.</p>
+          <h2 id="research-title">Research</h2>
         </div>
         <div class="program-grid">
           <article class="program program-math">
-            <p class="program-label"><span aria-hidden="true"></span>Mathematical capabilities</p>
-            <h3>Reasoning across the model stack</h3>
-            <p>Full-stack model development for mathematical reasoning, spanning data, pre-training, mid-training, post-training, inference, and agents.</p>
+            <h3>Mathematical capabilities</h3>
+            <p>We develop mathematical reasoning across pre-training, mid-training, post-training, inference, and agents.</p>
           </article>
           <article class="program program-verification">
-            <p class="program-label"><span aria-hidden="true"></span>Verification</p>
-            <h3>Systems worthy of reliance</h3>
-            <p>Formal verification for training infrastructure and verifier-driven agents that remain efficient and reliable across long-horizon tasks.</p>
+            <h3>Verification</h3>
+            <p>We apply formal methods to training infrastructure and build verifiers that make long-horizon agents more reliable and efficient.</p>
           </article>
         </div>
         <aside class="current-note" aria-label="Current work note">
-          <p class="meta-label">Current work</p>
-          <p>I also contributed to <a href="https://www.apodex.ai/">Apodex 1.0</a>, a verification-centric system for deep research.</p>
+          <p><a href="https://www.apodex.ai/">Apodex 1.0</a> is a verification-centric system for deep research; I contributed to its first release.</p>
         </aside>
       </div>
     </section>
 
     <section class="section shell" id="selected-work" aria-labelledby="selected-title">
       <div class="section-intro selected-intro">
-        <p class="meta-label">Representative systems</p>
         <h2 id="selected-title">Selected work</h2>
-        <p>Public systems and research artifacts spanning model capability, formal methods, and reliable agents.</p>
       </div>
       <div class="system-list">
         <article class="system-row" id="goedel-code-prover">
+          <p class="system-meta">2026 · COLM</p>
           <div class="system-heading">
-            <p class="system-meta">COLM · 2026</p>
-            <h3><a href="https://arxiv.org/abs/2603.19329">Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art Code Verification</a></h3>
-            <p>A proof-search system for producing code together with machine-checkable correctness arguments.</p>
-            <div class="artifact-links"><a href="https://arxiv.org/abs/2603.19329">Paper<span aria-hidden="true">↗</span></a></div>
+            <h3><a href="https://arxiv.org/abs/2603.19329">Goedel-Code-Prover</a></h3>
+            <p>Decomposes code-verification goals into simpler subgoals, then uses one policy for decomposition and proof completion.</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>Verified code generation</dd></div>
-            <div><dt>System</dt><dd>Hierarchical proof search</dd></div>
-            <div><dt>Evidence</dt><dd>COLM 2026 · paper</dd></div>
-          </dl>
+          <div class="artifact-links"><a href="https://arxiv.org/abs/2603.19329">Paper<span aria-hidden="true">↗</span></a></div>
         </article>
 <article class="system-row" id="goedel2">
+          <p class="system-meta">2026 · ICLR</p>
           <div class="system-heading">
-            <p class="system-meta">International Conference on Learning Representations (ICLR) · 2026</p>
-            <h3><a href="https://blog.goedel-prover.com/">Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction</a></h3>
-            <p>An open theorem-proving model built around scaffolded data synthesis and iterative self-correction.</p>
-            <div class="artifact-links"><a href="https://arxiv.org/abs/2508.03613">arXiv<span aria-hidden="true">↗</span></a><a href="https://blog.goedel-prover.com/">Project<span aria-hidden="true">↗</span></a><a href="https://github.com/Goedel-LM/Goedel-Prover-V2">Code<span aria-hidden="true">↗</span></a></div>
+            <h3><a href="https://blog.goedel-prover.com/">Goedel-Prover-V2</a></h3>
+            <p>Trains open theorem provers through progressively harder synthetic problems, compiler-guided self-correction, and model averaging.</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>Formal theorem proving</dd></div>
-            <div><dt>System</dt><dd>Data synthesis + self-correction</dd></div>
-            <div><dt>Evidence</dt><dd>ICLR 2026 · open code</dd></div>
-          </dl>
+          <div class="artifact-links"><a href="https://arxiv.org/abs/2508.03613">arXiv<span aria-hidden="true">↗</span></a><a href="https://blog.goedel-prover.com/">Project<span aria-hidden="true">↗</span></a><a href="https://github.com/Goedel-LM/Goedel-Prover-V2">Code<span aria-hidden="true">↗</span></a></div>
         </article>
 <article class="system-row" id="verina">
+          <p class="system-meta">2026 · ICLR</p>
           <div class="system-heading">
-            <p class="system-meta">International Conference on Learning Representations (ICLR) · 2026</p>
-            <h3><a href="https://verina.io/">Verina: Benchmarking Verifiable Code Generation</a></h3>
-            <p>A benchmark for the joint generation of code, specifications, and proofs in Lean.</p>
-            <div class="artifact-links"><a href="https://arxiv.org/abs/2505.23135">arXiv<span aria-hidden="true">↗</span></a><a href="https://verina.io/">Project<span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/sunblaze-ucb/verina">Data<span aria-hidden="true">↗</span></a><a href="https://github.com/sunblaze-ucb/verina">Code<span aria-hidden="true">↗</span></a></div>
+            <h3><a href="https://verina.io/">Verina</a></h3>
+            <p>Provides 189 manually curated Lean tasks for evaluating code, specification, and proof generation—separately and together.</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>Verifiable code generation</dd></div>
-            <div><dt>System</dt><dd>Code–specification–proof benchmark</dd></div>
-            <div><dt>Evidence</dt><dd>ICLR 2026 · data + code</dd></div>
-          </dl>
+          <div class="artifact-links"><a href="https://arxiv.org/abs/2505.23135">arXiv<span aria-hidden="true">↗</span></a><a href="https://verina.io/">Project<span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/sunblaze-ucb/verina">Data<span aria-hidden="true">↗</span></a><a href="https://github.com/sunblaze-ucb/verina">Code<span aria-hidden="true">↗</span></a></div>
         </article>
 <article class="system-row" id="leandojo">
+          <p class="system-meta">2023 · NeurIPS oral</p>
           <div class="system-heading">
-            <p class="system-meta">Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track · 2023 · Oral presentation</p>
-            <h3><a href="https://leandojo.org/leandojo">LeanDojo: Theorem Proving with Retrieval-Augmented Language Models</a></h3>
-            <p>An open environment that connects Lean repositories, retrieval, training data, and learned proof search.</p>
-            <div class="artifact-links"><a href="https://arxiv.org/abs/2306.15626">arXiv<span aria-hidden="true">↗</span></a><a href="https://leandojo.org/leandojo">Project<span aria-hidden="true">↗</span></a><a href="https://github.com/orgs/lean-dojo">Code<span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=qvaR_VXB4fA&amp;feature=youtu.be">Talk<span aria-hidden="true">↗</span></a><a href="data/LeanDojo_slides.pdf">Slides<span aria-hidden="true">↗</span></a><a href="https://www.marktechpost.com/2023/07/01/can-llms-generate-mathematical-proofs-that-can-be-rigorously-checked-meet-leandojo-an-open-source-ai-playground-with-toolkits-benchmarks-and-models-for-large-language-models-to-prove-formal-theore/">Media<span aria-hidden="true">↗</span></a></div>
+            <h3><a href="https://leandojo.org/leandojo">LeanDojo</a></h3>
+            <p>Opened Lean repositories to programmatic interaction, premise retrieval, training, and reproducible evaluation.</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>Proof search in Lean</dd></div>
-            <div><dt>System</dt><dd>Toolkit, benchmark, and models</dd></div>
-            <div><dt>Evidence</dt><dd>NeurIPS 2023 oral · open source</dd></div>
-          </dl>
+          <div class="artifact-links"><a href="https://arxiv.org/abs/2306.15626">arXiv<span aria-hidden="true">↗</span></a><a href="https://leandojo.org/leandojo">Project<span aria-hidden="true">↗</span></a><a href="https://github.com/orgs/lean-dojo">Code<span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=qvaR_VXB4fA&amp;feature=youtu.be">Talk<span aria-hidden="true">↗</span></a><a href="data/LeanDojo_slides.pdf">Slides<span aria-hidden="true">↗</span></a><a href="https://www.marktechpost.com/2023/07/01/can-llms-generate-mathematical-proofs-that-can-be-rigorously-checked-meet-leandojo-an-open-source-ai-playground-with-toolkits-benchmarks-and-models-for-large-language-models-to-prove-formal-theore/">Media<span aria-hidden="true">↗</span></a></div>
         </article>
 <article class="system-row" id="formal-mathematical-reasoning">
+          <p class="system-meta">2025 · ICML spotlight / CACM</p>
           <div class="system-heading">
-            <p class="system-meta">International Conference on Machine Learning (ICML), Position Papers Track · 2025 · Spotlight; Separate version accepted to Communications of the ACM</p>
-            <h3><a href="https://arxiv.org/abs/2412.16075">Formal Mathematical Reasoning: A New Frontier in AI</a></h3>
-            <p>A research agenda for AI systems whose mathematical outputs can be checked by formal proof assistants.</p>
-            <div class="artifact-links"><a href="https://arxiv.org/abs/2412.16075">arXiv<span aria-hidden="true">↗</span></a><a href="https://cacm.acm.org/research/formal-reasoning-meets-llms-toward-ai-for-mathematics-and-verification/">CACM<span aria-hidden="true">↗</span></a></div>
+            <h3><a href="https://arxiv.org/abs/2412.16075">Formal Mathematical Reasoning</a></h3>
+            <p>Makes the case for proof assistants as both correctness guarantees and automatic feedback for AI in mathematics.</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>The correctness bottleneck</dd></div>
-            <div><dt>System</dt><dd>A formal-reasoning research agenda</dd></div>
-            <div><dt>Evidence</dt><dd>ICML 2025 spotlight · CACM</dd></div>
-          </dl>
+          <div class="artifact-links"><a href="https://arxiv.org/abs/2412.16075">arXiv<span aria-hidden="true">↗</span></a><a href="https://cacm.acm.org/research/formal-reasoning-meets-llms-toward-ai-for-mathematics-and-verification/">CACM<span aria-hidden="true">↗</span></a></div>
         </article>
 <article class="system-row" id="proofoptimizer">
+          <p class="system-meta">2026 · ICLR</p>
           <div class="system-heading">
-            <p class="system-meta">International Conference on Learning Representations (ICLR) · 2026</p>
-            <h3><a href="https://proof-optimizer.github.io/">ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations</a></h3>
-            <p>A verifier-guided system that makes correct formal proofs shorter, clearer, and easier to inspect.</p>
-            <div class="artifact-links"><a href="https://arxiv.org/abs/2510.15700">arXiv<span aria-hidden="true">↗</span></a><a href="https://proof-optimizer.github.io/">Project<span aria-hidden="true">↗</span></a><a href="https://proof-optimizer.github.io/demo.html">Demo<span aria-hidden="true">↗</span></a></div>
+            <h3><a href="https://proof-optimizer.github.io/">ProofOptimizer</a></h3>
+            <p>Trains a Lean proof simplifier with expert iteration and reinforcement learning, using the verifier as the training signal.</p>
           </div>
-          <dl class="evidence-line">
-            <div><dt>Problem</dt><dd>Long, opaque formal proofs</dd></div>
-            <div><dt>System</dt><dd>Verifier-guided proof simplification</dd></div>
-            <div><dt>Evidence</dt><dd>ICLR 2026 · public demo</dd></div>
-          </dl>
+          <div class="artifact-links"><a href="https://arxiv.org/abs/2510.15700">arXiv<span aria-hidden="true">↗</span></a><a href="https://proof-optimizer.github.io/">Project<span aria-hidden="true">↗</span></a><a href="https://proof-optimizer.github.io/demo.html">Demo<span aria-hidden="true">↗</span></a></div>
         </article>
       </div>
       <p class="record-link"><a href="archive.html">View the complete research record<span aria-hidden="true">→</span></a></p>
@@ -175,8 +137,7 @@
     <section class="section section-tinted" aria-labelledby="background-title">
       <div class="shell background-grid">
         <div class="section-intro">
-          <p class="meta-label">Background</p>
-          <h2 id="background-title">Research, systems, and leadership.</h2>
+          <h2 id="background-title">Background</h2>
         </div>
         <ol class="compact-timeline">
           <li><span>Now</span><div><strong>Apodex</strong><p>Lead Scientist, Verifiable AI Lab</p></div></li>

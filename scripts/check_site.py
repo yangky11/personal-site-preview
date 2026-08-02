@@ -112,6 +112,11 @@ if len(ids) != len(set(ids)):
     errors.append("structured record: duplicate publication IDs")
 if sum(bool(item["featured"]) for item in publications) != 6:
     errors.append("structured record: expected six featured works")
+for publication in (item for item in publications if item["featured"]):
+    detail = publication.get("featured_detail", {})
+    missing_detail = {"order", "title", "citation", "summary"} - set(detail)
+    if missing_detail:
+        errors.append(f"{publication['id']}: featured detail missing {sorted(missing_detail)}")
 if pages[ROOT / "archive.html"].publication_count != 29:
     errors.append(f"archive.html: expected 29 publication rows, found {pages[ROOT / 'archive.html'].publication_count}")
 if pages[ROOT / "index.html"].system_count != 6:
@@ -157,6 +162,11 @@ for path in ROOT.glob("*.html"):
     text = path.read_text().lower()
     if any(token in text for token in ("meta-logo", "favicon.ico", "googletagmanager", "gtag(")):
         errors.append(f"{path.name}: stale favicon or production analytics reference")
+
+home_text = (ROOT / "index.html").read_text()
+for discarded_label in (">Problem<", ">System<", ">Evidence<", "evidence-line"):
+    if discarded_label in home_text:
+        errors.append(f"index.html: discarded pitch-deck label remains: {discarded_label}")
 
 for forbidden in ("favicon.ico", "android-chrome-192x192.png", "android-chrome-512x512.png"):
     if (ROOT / "images" / forbidden).exists():
